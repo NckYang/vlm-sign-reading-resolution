@@ -1,0 +1,7 @@
+sample_id,pair_id,scene_id,gold,full,half,quarter,boxed
+pair-01-on,p01,scene01,YES,pair-01-on-full.png,pair-01-on-half.png,pair-01-on-quarter.png,pair-01-on-boxed.png
+pair-01-beside,p01,scene01,NO,pair-01-beside-full.png,pair-01-beside-half.png,pair-01-beside-quarter.png,pair-01-beside-boxed.png
+pair-02-on,p02,scene03,YES,pair-02-on-full.png,pair-02-on-half.png,pair-02-on-quarter.png,pair-02-on-boxed.png
+pair-02-beside,p02,scene03,NO,pair-02-beside-full.png,pair-02-beside-half.png,pair-02-beside-quarter.png,pair-02-beside-boxed.png
+pair-03-on,p03,scene05,YES,pair-03-on-full.png,pair-03-on-half.png,pair-03-on-quarter.png,pair-03-on-boxed.png
+pair-03-beside,p03,scene05,NO,pair-03-beside-full.png,pair-03-beside-half.png,pair-03-beside-quarter.png,pair-03-beside-boxed.png

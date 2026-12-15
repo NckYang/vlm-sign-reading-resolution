@@ -1,0 +1,9 @@
+sample_id,pair_id,scene_id,gold,full
+d01-on,d01,c01,YES,d01-on.png
+d01-empty,d01,c01,NO,d01-empty.png
+d02-on,d02,c02,YES,d02-on.png
+d02-empty,d02,c02,NO,d02-empty.png
+d03-on,d03,c08,YES,d03-on.png
+d03-empty,d03,c08,NO,d03-empty.png
+d04-on,d04,c10,YES,d04-on.png
+d04-empty,d04,c10,NO,d04-empty.png

@@ -1,0 +1,5 @@
+condition,images,correct,pairs,both_correct,false_alarms,beside_images,misses,on_images,invalid,median_seconds
+full,6,3,3,0,1,3,2,3,0,1.651
+half,6,3,3,0,1,3,2,3,0,1.047
+quarter,6,3,3,0,0,3,3,3,0,1.049
+boxed,6,3,3,0,0,3,3,3,0,1.063

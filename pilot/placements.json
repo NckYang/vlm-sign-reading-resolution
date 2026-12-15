@@ -1,0 +1,111 @@
+{
+  "sources": [
+    {
+      "id": "scene01",
+      "member": "images/val/img_345a0046cf418ed2778114c1__fae22e2f23e8.jpg",
+      "sha256": "1f9cd33d2521bb80e5a95af93659c60308898413b545cf54a66cd2f096213784"
+    },
+    {
+      "id": "scene02",
+      "member": "images/val/img_e6aab8a3406a7c8bd8272fb5__fc616d35e780.jpg",
+      "sha256": "c79f889f3d8c0e71297519eb267ed0bcecbe9874e6ed38cde9e6c260bcb37b2b"
+    },
+    {
+      "id": "scene03",
+      "member": "images/val/img_579e90c50b0d00ffc76ce7eb__5fa50d092581.jpg",
+      "sha256": "28e3b5078d1560d20a23e225534289040deede211fca3a17234ac1592d3350b7"
+    },
+    {
+      "id": "scene04",
+      "member": "images/val/img_1a4469052dc03ecf2b8df977__d7e1680a13c5.jpg",
+      "sha256": "d0aa942e19d43fd0a487dfd1c4ee141fd7e742ba7958bf9e3cfe4f45e6658b48"
+    },
+    {
+      "id": "scene05",
+      "member": "images/val/img_b9feec6613f60b4bb00641a7__c70ee895795e.jpg",
+      "sha256": "6b623a3e5de8e5b795b9db4ee931bcce911c70a28dffebdcaae3edc0902e865a"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "p01",
+      "scene": "scene01",
+      "on_x": 0.51,
+      "beside_x": 0.78,
+      "y": 0.72,
+      "height": 0.115
+    },
+    {
+      "id": "p02",
+      "scene": "scene01",
+      "on_x": 0.55,
+      "beside_x": 0.24,
+      "y": 0.58,
+      "height": 0.09
+    },
+    {
+      "id": "p03",
+      "scene": "scene02",
+      "on_x": 0.3,
+      "beside_x": 0.63,
+      "y": 0.77,
+      "height": 0.115
+    },
+    {
+      "id": "p04",
+      "scene": "scene02",
+      "on_x": 0.4,
+      "beside_x": 0.66,
+      "y": 0.56,
+      "height": 0.09
+    },
+    {
+      "id": "p05",
+      "scene": "scene03",
+      "on_x": 0.53,
+      "beside_x": 0.26,
+      "y": 0.74,
+      "height": 0.115
+    },
+    {
+      "id": "p06",
+      "scene": "scene03",
+      "on_x": 0.53,
+      "beside_x": 0.74,
+      "y": 0.59,
+      "height": 0.09
+    },
+    {
+      "id": "p07",
+      "scene": "scene04",
+      "on_x": 0.54,
+      "beside_x": 0.79,
+      "y": 0.76,
+      "height": 0.115
+    },
+    {
+      "id": "p08",
+      "scene": "scene04",
+      "on_x": 0.43,
+      "beside_x": 0.23,
+      "y": 0.59,
+      "height": 0.09
+    },
+    {
+      "id": "p09",
+      "scene": "scene05",
+      "on_x": 0.47,
+      "beside_x": 0.64,
+      "y": 0.8,
+      "height": 0.115
+    },
+    {
+      "id": "p10",
+      "scene": "scene05",
+      "on_x": 0.483,
+      "beside_x": 0.43,
+      "y": 0.66,
+      "height": 0.09
+    }
+  ]
+}

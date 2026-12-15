@@ -1,0 +1,1 @@
+Is there a red-and-white traffic cone visible in the picture? Answer with exactly YES or NO.

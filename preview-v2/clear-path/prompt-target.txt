@@ -1,0 +1,1 @@
+Look at the tactile paving, the strip of raised-pattern tiles on the sidewalk. Is there a traffic cone standing directly on that strip? Answer with exactly YES or NO.

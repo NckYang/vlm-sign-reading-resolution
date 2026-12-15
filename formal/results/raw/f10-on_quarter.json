@@ -1,0 +1,43 @@
+{
+  "sample_id": "f10-on",
+  "condition": "quarter",
+  "prompt": "Look at the strip of tactile paving in the foreground. Does the base of a red-and-white traffic cone cover part of the raised-pattern tiles? If no traffic cone is visible, answer NO. Answer with exactly YES or NO.",
+  "image_sha256": "6d2efb6284e1227519927370ec9428b6736ad653d662344a1795b33c78fd76d6",
+  "elapsed_seconds": 0.8051970999949845,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "YES"
+        }
+      }
+    ],
+    "created": 1797353992,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 316,
+      "total_tokens": 318,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-LMVB1LOJsF7uwsyUiWGE6694UJvkT4au",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 316,
+      "prompt_ms": 728.448,
+      "prompt_per_token_ms": 2.3052151898734174,
+      "prompt_per_second": 433.79898084695134,
+      "predicted_n": 2,
+      "predicted_ms": 19.973,
+      "predicted_per_token_ms": 19.973,
+      "predicted_per_second": 50.06759124818505
+    }
+  }
+}

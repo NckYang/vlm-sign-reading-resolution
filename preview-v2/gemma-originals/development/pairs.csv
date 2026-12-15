@@ -1,0 +1,5 @@
+condition,pair_id,scene_id,on_answer,beside_answer,both_correct
+full,d01,c01,YES,YES,0
+full,d02,c02,YES,YES,0
+full,d03,c08,YES,YES,0
+full,d04,c10,YES,YES,0

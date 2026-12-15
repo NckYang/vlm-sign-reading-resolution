@@ -1,0 +1,43 @@
+{
+  "sample_id": "d03-on",
+  "condition": "full",
+  "prompt": "Look at the traffic cone and the tactile paving, the textured strip for pedestrians with visual impairments. Is the base of the traffic cone resting on that tactile paving? Answer with exactly YES or NO.",
+  "image_sha256": "ae54ff8ad65e55dc3f7fdd68531d297416f24b4e97599d03d13c66f783f445dd",
+  "elapsed_seconds": 0.8752780000031635,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "YES"
+        }
+      }
+    ],
+    "created": 1797351783,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 306,
+      "total_tokens": 308,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-A3gNEYO6QxgQl1xOObN4d9aGW91LXsER",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 306,
+      "prompt_ms": 752.527,
+      "prompt_per_token_ms": 2.4592385620915036,
+      "prompt_per_second": 406.6299282284888,
+      "predicted_n": 2,
+      "predicted_ms": 19.149,
+      "predicted_per_token_ms": 19.149,
+      "predicted_per_second": 52.22204814872839
+    }
+  }
+}

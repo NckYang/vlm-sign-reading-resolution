@@ -1,0 +1,9 @@
+sample_id,pair_id,scene_id,condition,gold,answer,correct,elapsed_seconds,raw_answer
+d01-on,d01,c01,full,YES,YES,1,17.3088,YES
+d01-beside,d01,c01,full,NO,YES,0,0.9367,YES
+d02-on,d02,c02,full,YES,YES,1,0.9697,YES
+d02-beside,d02,c02,full,NO,YES,0,0.93,YES
+d03-on,d03,c08,full,YES,YES,1,0.9087,YES
+d03-beside,d03,c08,full,NO,YES,0,0.8934,YES
+d04-on,d04,c10,full,YES,YES,1,0.9189,YES
+d04-beside,d04,c10,full,NO,YES,0,0.9064,YES

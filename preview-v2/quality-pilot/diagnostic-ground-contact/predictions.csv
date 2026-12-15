@@ -1,0 +1,7 @@
+sample_id,pair_id,scene_id,condition,gold,answer,correct,elapsed_seconds,raw_answer
+pair-01-on,p01,scene01,full,YES,NO,0,1.4756,NO
+pair-01-beside,p01,scene01,full,NO,NO,1,1.0707,NO
+pair-02-on,p02,scene03,full,YES,NO,0,1.0466,NO
+pair-02-beside,p02,scene03,full,NO,NO,1,1.0805,NO
+pair-03-on,p03,scene05,full,YES,NO,0,0.785,NO
+pair-03-beside,p03,scene05,full,NO,NO,1,0.7765,NO

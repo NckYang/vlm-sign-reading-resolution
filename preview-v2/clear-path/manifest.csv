@@ -1,0 +1,9 @@
+sample_id,pair_id,scene_id,gold,full,half,quarter
+d02-on,d02,c02,YES,d02-on-full.png,d02-on-half.png,d02-on-quarter.png
+d02-empty,d02,c02,NO,d02-empty-full.png,d02-empty-half.png,d02-empty-quarter.png
+d03-on,d03,c08,YES,d03-on-full.png,d03-on-half.png,d03-on-quarter.png
+d03-empty,d03,c08,NO,d03-empty-full.png,d03-empty-half.png,d03-empty-quarter.png
+d04-on,d04,c10,YES,d04-on-full.png,d04-on-half.png,d04-on-quarter.png
+d04-empty,d04,c10,NO,d04-empty-full.png,d04-empty-half.png,d04-empty-quarter.png
+d05-on,d05,scene03,YES,d05-on-full.png,d05-on-half.png,d05-on-quarter.png
+d05-empty,d05,scene03,NO,d05-empty-full.png,d05-empty-half.png,d05-empty-quarter.png

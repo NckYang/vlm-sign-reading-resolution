@@ -1,0 +1,43 @@
+{
+  "sample_id": "d01-empty",
+  "condition": "quarter",
+  "prompt": "Look at the tactile paving, the strip of raised-pattern tiles on the sidewalk. Is there any obstacle standing directly on that strip? Answer with exactly YES or NO.",
+  "image_sha256": "ebfd2ae4c9c470970e5f9b3de5eace0ae11da0a326a10d1da107eef514e5c648",
+  "elapsed_seconds": 0.8058737000028486,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "NO"
+        }
+      }
+    ],
+    "created": 1797352469,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 301,
+      "total_tokens": 303,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-sBEfro5xh4TJspkhaSzTwniAFKUIzVSe",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 301,
+      "prompt_ms": 742.545,
+      "prompt_per_token_ms": 2.4669269102990032,
+      "prompt_per_second": 405.3626379546021,
+      "predicted_n": 2,
+      "predicted_ms": 19.568,
+      "predicted_per_token_ms": 19.568,
+      "predicted_per_second": 51.103843008994275
+    }
+  }
+}

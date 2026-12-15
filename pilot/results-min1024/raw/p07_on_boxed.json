@@ -1,0 +1,43 @@
+{
+  "sample_id": "p07_on",
+  "condition": "boxed",
+  "prompt": "Look at the orange traffic cone and the tactile paving, the textured strip for pedestrians with visual impairments. Is the base of the orange traffic cone resting on that tactile paving? Answer with exactly YES or NO.",
+  "image_sha256": "9cbe395fc6f68452f1a1da41bfc7d67900b6cfd5ee3a11bae9933f6ad8b3b984",
+  "elapsed_seconds": 1.1386683999990055,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "NO"
+        }
+      }
+    ],
+    "created": 1797348024,
+    "model": "Qwen2.5-VL-3B-Instruct-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 1099,
+      "total_tokens": 1101,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-v1Z0X1PY7xltwbIiDVjCpDx0MSnyPq5E",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 1099,
+      "prompt_ms": 1062.933,
+      "prompt_per_token_ms": 0.967181983621474,
+      "prompt_per_second": 1033.9315836463823,
+      "predicted_n": 2,
+      "predicted_ms": 14.31,
+      "predicted_per_token_ms": 14.31,
+      "predicted_per_second": 69.88120195667365
+    }
+  }
+}

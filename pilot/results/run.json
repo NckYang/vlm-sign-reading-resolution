@@ -1,0 +1,19 @@
+{
+  "model": "ggml-org/Qwen2.5-VL-3B-Instruct-GGUF",
+  "model_revision": "5037fcf",
+  "language_weights": "Q4_K_M",
+  "vision_projector": "Q8_0",
+  "engine": "llama.cpp b13331, commit 9a576d607, Windows Vulkan x64",
+  "device": "NVIDIA GeForce RTX 3050",
+  "requested_gpu_layers": 99,
+  "context_size": 3072,
+  "parallel_slots": 1,
+  "image_min_tokens": "runtime default",
+  "temperature": 0,
+  "seed": 42,
+  "max_output_tokens": 12,
+  "background_count": 5,
+  "pair_count": 10,
+  "input_image_count": 20,
+  "response_count": 40
+}

@@ -1,0 +1,13 @@
+condition,pair_id,scene_id,on_answer,beside_answer,both_correct
+full,d01,c01,NO,NO,0
+full,d02,c02,NO,NO,0
+full,d03,c08,NO,NO,0
+full,d04,c10,NO,NO,0
+half,d01,c01,NO,NO,0
+half,d02,c02,NO,NO,0
+half,d03,c08,NO,NO,0
+half,d04,c10,NO,NO,0
+quarter,d01,c01,NO,NO,0
+quarter,d02,c02,NO,NO,0
+quarter,d03,c08,NO,NO,0
+quarter,d04,c10,NO,NO,0
