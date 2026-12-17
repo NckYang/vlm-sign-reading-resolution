@@ -1,4 +1,4 @@
-﻿# HW3 mini-thesis 初稿
+# HW3 mini-thesis 初稿
 
 本稿採 HW3 指定的單欄 arXiv preprint 樣式，依課堂投影片第 28–29 頁拆成下列檔案。作者欄沿用 HW1 檔名中的姓名與學號。
 
@@ -30,5 +30,5 @@ xelatex -halt-on-error main.tex
 
 LaTeX 樣式來源見 [作業指定的 Overleaf 模板](https://www.overleaf.com/latex/templates/style-and-template-for-preprints-arxiv-bio-arxiv/fxsnsrzpnvwc) 與 [arxiv-style 原始碼](https://github.com/kourgeorge/arxiv-style)。
 
-全文修訂版見 [HW3-research-revised.pdf](HW3-research-revised.pdf)。
+全文修訂版見 [vlm-sign-reading-resolution.pdf](vlm-sign-reading-resolution.pdf)。
 

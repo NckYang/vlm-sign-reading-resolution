@@ -1,8 +1,8 @@
-﻿# 影像解析度對視覺語言模型判讀指標方向的影響
+# 影像解析度對視覺語言模型判讀指標方向的影響
 
 HW3 mini-thesis。以 Gemma 3 4B IT 測試 20 張實拍指標的 40 支箭頭，比較「指定列位置」與「指定設施名稱」兩種提問。在四分之一解析度下，兩問各答對 33/40 與 34/40，但有 9/40 支箭頭得到相反的方向。
 
-- [論文 PDF](paper/HW3-research-revised.pdf)
+- [論文 PDF](paper/vlm-sign-reading-resolution.pdf)
 - [LaTeX 原始檔及編譯方式](paper/README.md)
 - [正式實驗規格](sign-formal/PROTOCOL.md)及[執行環境與 SHA-256](sign-formal/runtime.json)
 
