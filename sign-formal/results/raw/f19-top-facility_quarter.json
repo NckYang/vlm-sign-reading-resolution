@@ -1,0 +1,43 @@
+{
+  "sample_id": "f19-top-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Balcony Café on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "a7338449d15719db850783200438bb18aab1953e8c841acd25068f53302f8823",
+  "elapsed_seconds": 5.462747999998101,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797445222,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 289,
+      "total_tokens": 291,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-OBvvMisKub6GvFlPMEWLzKJflDDRKykI",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 289,
+      "prompt_ms": 5417.701,
+      "prompt_per_token_ms": 18.74637024221453,
+      "prompt_per_second": 53.34365997680566,
+      "predicted_n": 2,
+      "predicted_ms": 18.975,
+      "predicted_per_token_ms": 18.975,
+      "predicted_per_second": 52.700922266139656
+    }
+  }
+}

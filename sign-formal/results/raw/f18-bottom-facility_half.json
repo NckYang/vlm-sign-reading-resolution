@@ -1,0 +1,43 @@
+{
+  "sample_id": "f18-bottom-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Rooms 812-822 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "1b034ea92b150460141108d8fc9717004cae09383dd7dcefcdc73a28e2a920e3",
+  "elapsed_seconds": 5.448635100001411,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797445037,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 295,
+      "total_tokens": 297,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-LRGqxs5u3kPX0QPGzxuHWnhCWdnlqSnm",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 295,
+      "prompt_ms": 5415.266,
+      "prompt_per_token_ms": 18.356833898305084,
+      "prompt_per_second": 54.47562502008212,
+      "predicted_n": 2,
+      "predicted_ms": 17.915,
+      "predicted_per_token_ms": 17.915,
+      "predicted_per_second": 55.81914596706671
+    }
+  }
+}

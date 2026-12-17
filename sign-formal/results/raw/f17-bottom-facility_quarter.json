@@ -1,0 +1,43 @@
+{
+  "sample_id": "f17-bottom-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Rooms 605-608 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "141f7ee148c4f18d48f5607a2774a678b510eae754863a5a46d22de757189679",
+  "elapsed_seconds": 0.7514210000008461,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797445213,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 295,
+      "total_tokens": 297,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-LsDzRRJlFAv81GFe2E901NteMenM588Y",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 295,
+      "prompt_ms": 716.092,
+      "prompt_per_token_ms": 2.4274305084745764,
+      "prompt_per_second": 411.95824000268124,
+      "predicted_n": 2,
+      "predicted_ms": 19.035,
+      "predicted_per_token_ms": 19.035,
+      "predicted_per_second": 52.53480430785395
+    }
+  }
+}

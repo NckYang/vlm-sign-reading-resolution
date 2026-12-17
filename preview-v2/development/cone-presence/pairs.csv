@@ -1,5 +1,0 @@
-condition,pair_id,scene_id,on_answer,beside_answer,both_correct
-full,d01,c01,YES,NO,1
-full,d02,c02,YES,NO,1
-full,d03,c08,YES,NO,1
-full,d04,c10,YES,NO,1

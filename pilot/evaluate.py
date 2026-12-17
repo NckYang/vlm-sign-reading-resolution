@@ -7,6 +7,7 @@ import json
 import re
 import statistics
 import subprocess
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -28,13 +29,13 @@ def parse_answer(raw):
     return match.group(1).upper() if match else "INVALID"
 
 
-def ask(endpoint, image):
+def ask(endpoint, image, prompt=PROMPT):
     request = {
         "model": MODEL,
         "messages": [{"role": "user", "content": [
             {"type": "image_url", "image_url": {
                 "url": "data:image/png;base64," + base64.b64encode(image).decode("ascii")}},
-            {"type": "text", "text": PROMPT},
+            {"type": "text", "text": prompt},
         ]}],
         "temperature": 0, "seed": 42, "max_tokens": 12,
         "cache_prompt": False,
@@ -123,22 +124,25 @@ def infer(rows, args, endpoint, raw_dir, server=None):
             if time.monotonic() >= deadline:
                 raise RuntimeError(f"Server did not become ready. See {args.output / 'server.log'}")
         time.sleep(1)
-    for row in rows:
-        for condition in CONDITIONS:
-            key = f'{row["sample_id"]}_{condition}'
-            target = raw_dir / f"{key}.json"
-            if target.exists():
-                continue
-            image = (ROOT / row[condition]).read_bytes()
-            response, elapsed = ask(endpoint, image)
-            temporary = target.with_suffix(".part")
-            temporary.write_text(json.dumps(dict(
-                sample_id=row["sample_id"],condition=condition,prompt=PROMPT,
-                image_sha256=hashlib.sha256(image).hexdigest(),
-                elapsed_seconds=elapsed,response=response,
-            ), indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
-            temporary.replace(target)
-            print(f"{key}: {elapsed:.2f}s", flush=True)
+    requests = ((row, condition) for row in rows for condition in CONDITIONS)
+    if getattr(args, "directional", False):
+        requests = ((row, condition) for condition in CONDITIONS for row in rows)
+    for row, condition in requests:
+        key = f'{row["sample_id"]}_{condition}'
+        target = raw_dir / f"{key}.json"
+        if target.exists():
+            continue
+        image = (ROOT / row[condition]).read_bytes()
+        prompt = row.get("prompt", PROMPT)
+        response, elapsed = ask(endpoint, image, prompt)
+        temporary = target.with_suffix(".part")
+        temporary.write_text(json.dumps(dict(
+            sample_id=row["sample_id"],condition=condition,prompt=prompt,
+            image_sha256=hashlib.sha256(image).hexdigest(),
+            elapsed_seconds=elapsed,response=response,
+        ), indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
+        temporary.replace(target)
+        print(f"{key}: {elapsed:.2f}s", flush=True)
 
 
 def run(rows, args):
@@ -173,6 +177,7 @@ if __name__ == "__main__":
     parser.add_argument("--gpu-layers", type=int, default=99)
     parser.add_argument("--use-running-server", action="store_true")
     parser.add_argument("--score-only", action="store_true")
+    parser.add_argument("--directional", action="store_true")
     options = parser.parse_args()
     ROOT = options.manifest.resolve().parent
     CONDITIONS = tuple(options.conditions.split(","))
@@ -191,4 +196,9 @@ if __name__ == "__main__":
         if not options.server:
             parser.error("--server is required for inference")
         run(rows, options)
-    score(rows, options.output)
+    if options.directional:
+        sys.path.insert(0, str(RUNTIME.parent / "sign-pilot"))
+        from score_signs import score_signs
+        score_signs(ROOT, CONDITIONS, rows, options.output)
+    else:
+        score(rows, options.output)

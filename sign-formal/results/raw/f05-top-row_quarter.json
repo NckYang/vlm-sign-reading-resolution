@@ -1,0 +1,43 @@
+{
+  "sample_id": "f05-top-row",
+  "condition": "quarter",
+  "prompt": "Does the arrow in the top row of this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "fd4fbd8e2b02bdcfe7455ea5a6c24e34386f3a3535ed16dc6ec02b466d07d607",
+  "elapsed_seconds": 5.47367650000524,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797445098,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 289,
+      "total_tokens": 291,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-TYJAGu3njDlvgCAQoNjRVMM8RNMO2d2l",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 289,
+      "prompt_ms": 5420.902,
+      "prompt_per_token_ms": 18.757446366782005,
+      "prompt_per_second": 53.312160965094,
+      "predicted_n": 2,
+      "predicted_ms": 18.198,
+      "predicted_per_token_ms": 18.198,
+      "predicted_per_second": 54.951093526761184
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sample_id": "f05-top-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Sculpture Running on the Waves on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "a9d18bb3b383a9436f7278f7c1f8b334dd91ac9060df917e25390538dd253d41",
+  "elapsed_seconds": 0.7499820000011823,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797444906,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 291,
+      "total_tokens": 293,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-ZskXikRMJ7hTbIOh4flWWdb4UodXhJ8c",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 291,
+      "prompt_ms": 713.659,
+      "prompt_per_token_ms": 2.4524364261168383,
+      "prompt_per_second": 407.7577666644714,
+      "predicted_n": 2,
+      "predicted_ms": 17.445,
+      "predicted_per_token_ms": 17.445,
+      "predicted_per_second": 57.32301519059902
+    }
+  }
+}

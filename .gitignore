@@ -1,3 +1,9 @@
 .hw3-runtime/
 __pycache__/
 *.part
+~$*
+*.log
+/reproduced/
+/reproduced-*/
+/sign-formal/aborted-first-run/
+/sign-formal/rerun/

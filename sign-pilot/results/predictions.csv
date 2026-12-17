@@ -1,0 +1,121 @@
+sample_id,sign_id,arrow,task,facility,condition,gold,answer,correct,elapsed_seconds,raw
+s01-top-row,s01,top,row,Toilets,full,LEFT,LEFT,1,1.6327,LEFT
+s01-top-facility,s01,top,facility,Toilets,full,LEFT,LEFT,1,0.8542,LEFT
+s01-bottom-row,s01,bottom,row,Gates 1-5,full,RIGHT,RIGHT,1,0.8421,RIGHT
+s01-bottom-facility,s01,bottom,facility,Gates 1-5,full,RIGHT,RIGHT,1,0.8381,RIGHT
+s02-top-row,s02,top,row,the escalator,full,RIGHT,RIGHT,1,0.8691,RIGHT
+s02-top-facility,s02,top,facility,the escalator,full,RIGHT,RIGHT,1,0.8204,RIGHT
+s02-bottom-row,s02,bottom,row,AED,full,LEFT,RIGHT,0,0.8355,RIGHT
+s02-bottom-facility,s02,bottom,facility,AED,full,LEFT,RIGHT,0,0.8506,RIGHT
+s03-top-row,s03,top,row,Gates E01-E19,full,LEFT,LEFT,1,0.8423,LEFT
+s03-top-facility,s03,top,facility,Gates E01-E19,full,LEFT,LEFT,1,0.8324,LEFT
+s03-bottom-row,s03,bottom,row,Gates E20-E27,full,RIGHT,RIGHT,1,0.8224,RIGHT
+s03-bottom-facility,s03,bottom,facility,Gates E20-E27,full,RIGHT,RIGHT,1,0.8229,RIGHT
+s04-top-row,s04,top,row,Gates 14 and 15,full,LEFT,LEFT,1,0.8399,LEFT
+s04-top-facility,s04,top,facility,Gates 14 and 15,full,LEFT,LEFT,1,0.8353,LEFT
+s04-bottom-row,s04,bottom,row,Gates 16-17,full,RIGHT,RIGHT,1,0.8265,RIGHT
+s04-bottom-facility,s04,bottom,facility,Gates 16-17,full,RIGHT,RIGHT,1,0.9401,RIGHT
+s05-top-row,s05,top,row,Gates 01-04,full,LEFT,LEFT,1,0.8949,LEFT
+s05-top-facility,s05,top,facility,Gates 01-04,full,LEFT,LEFT,1,0.8553,LEFT
+s05-bottom-row,s05,bottom,row,Gates 05-33,full,RIGHT,RIGHT,1,0.8543,RIGHT
+s05-bottom-facility,s05,bottom,facility,Gates 05-33,full,RIGHT,RIGHT,1,0.8775,RIGHT
+s06-top-row,s06,top,row,Toilets,full,LEFT,LEFT,1,0.8714,LEFT
+s06-top-facility,s06,top,facility,Toilets,full,LEFT,LEFT,1,0.8588,LEFT
+s06-bottom-row,s06,bottom,row,Receptions A4 to A6,full,RIGHT,RIGHT,1,0.85,RIGHT
+s06-bottom-facility,s06,bottom,facility,Receptions A4 to A6,full,RIGHT,RIGHT,1,0.8604,RIGHT
+s07-top-row,s07,top,row,Gates 1-4,full,LEFT,LEFT,1,0.8664,LEFT
+s07-top-facility,s07,top,facility,Gates 1-4,full,LEFT,RIGHT,0,0.8249,RIGHT
+s07-bottom-row,s07,bottom,row,Gates 5-12,full,RIGHT,RIGHT,1,0.8191,RIGHT
+s07-bottom-facility,s07,bottom,facility,Gates 5-12,full,RIGHT,RIGHT,1,0.8255,RIGHT
+s08-top-row,s08,top,row,Gates 36-48,full,RIGHT,RIGHT,1,0.8327,RIGHT
+s08-top-facility,s08,top,facility,Gates 36-48,full,RIGHT,RIGHT,1,0.8227,RIGHT
+s08-bottom-row,s08,bottom,row,Gates 51-57,full,LEFT,LEFT,1,0.8438,LEFT
+s08-bottom-facility,s08,bottom,facility,Gates 51-57,full,LEFT,LEFT,1,0.8425,LEFT
+s09-top-row,s09,top,row,Gate D11,full,RIGHT,RIGHT,1,0.8452,RIGHT
+s09-top-facility,s09,top,facility,Gate D11,full,RIGHT,RIGHT,1,1.1512,RIGHT
+s09-bottom-row,s09,bottom,row,Gates D12-18,full,LEFT,LEFT,1,0.9894,LEFT
+s09-bottom-facility,s09,bottom,facility,Gates D12-18,full,LEFT,LEFT,1,0.8968,LEFT
+s10-top-row,s10,top,row,Temple Univ Center City,full,LEFT,RIGHT,0,0.8336,RIGHT
+s10-top-facility,s10,top,facility,Temple Univ Center City,full,LEFT,LEFT,1,0.8098,LEFT
+s10-bottom-row,s10,bottom,row,Convention Center District,full,RIGHT,RIGHT,1,0.8166,RIGHT
+s10-bottom-facility,s10,bottom,facility,Convention Center District,full,RIGHT,RIGHT,1,0.8041,RIGHT
+s01-top-row,s01,top,row,Toilets,half,LEFT,LEFT,1,0.8158,LEFT
+s01-top-facility,s01,top,facility,Toilets,half,LEFT,LEFT,1,0.8021,LEFT
+s01-bottom-row,s01,bottom,row,Gates 1-5,half,RIGHT,RIGHT,1,0.8112,RIGHT
+s01-bottom-facility,s01,bottom,facility,Gates 1-5,half,RIGHT,RIGHT,1,0.8119,RIGHT
+s02-top-row,s02,top,row,the escalator,half,RIGHT,RIGHT,1,0.8052,RIGHT
+s02-top-facility,s02,top,facility,the escalator,half,RIGHT,RIGHT,1,0.7947,RIGHT
+s02-bottom-row,s02,bottom,row,AED,half,LEFT,RIGHT,0,0.7936,RIGHT
+s02-bottom-facility,s02,bottom,facility,AED,half,LEFT,RIGHT,0,0.8017,RIGHT
+s03-top-row,s03,top,row,Gates E01-E19,half,LEFT,LEFT,1,0.807,LEFT
+s03-top-facility,s03,top,facility,Gates E01-E19,half,LEFT,LEFT,1,0.7913,LEFT
+s03-bottom-row,s03,bottom,row,Gates E20-E27,half,RIGHT,RIGHT,1,0.7938,RIGHT
+s03-bottom-facility,s03,bottom,facility,Gates E20-E27,half,RIGHT,RIGHT,1,0.7998,RIGHT
+s04-top-row,s04,top,row,Gates 14 and 15,half,LEFT,LEFT,1,0.8205,LEFT
+s04-top-facility,s04,top,facility,Gates 14 and 15,half,LEFT,LEFT,1,0.8465,LEFT
+s04-bottom-row,s04,bottom,row,Gates 16-17,half,RIGHT,RIGHT,1,0.8201,RIGHT
+s04-bottom-facility,s04,bottom,facility,Gates 16-17,half,RIGHT,RIGHT,1,0.811,RIGHT
+s05-top-row,s05,top,row,Gates 01-04,half,LEFT,RIGHT,0,0.8495,RIGHT
+s05-top-facility,s05,top,facility,Gates 01-04,half,LEFT,LEFT,1,5.6042,LEFT
+s05-bottom-row,s05,bottom,row,Gates 05-33,half,RIGHT,RIGHT,1,5.5679,RIGHT
+s05-bottom-facility,s05,bottom,facility,Gates 05-33,half,RIGHT,RIGHT,1,5.657,RIGHT
+s06-top-row,s06,top,row,Toilets,half,LEFT,LEFT,1,5.691,LEFT
+s06-top-facility,s06,top,facility,Toilets,half,LEFT,LEFT,1,0.8222,LEFT
+s06-bottom-row,s06,bottom,row,Receptions A4 to A6,half,RIGHT,RIGHT,1,0.8379,RIGHT
+s06-bottom-facility,s06,bottom,facility,Receptions A4 to A6,half,RIGHT,RIGHT,1,0.8351,RIGHT
+s07-top-row,s07,top,row,Gates 1-4,half,LEFT,RIGHT,0,0.8389,RIGHT
+s07-top-facility,s07,top,facility,Gates 1-4,half,LEFT,RIGHT,0,0.7749,RIGHT
+s07-bottom-row,s07,bottom,row,Gates 5-12,half,RIGHT,RIGHT,1,0.7864,RIGHT
+s07-bottom-facility,s07,bottom,facility,Gates 5-12,half,RIGHT,RIGHT,1,0.7681,RIGHT
+s08-top-row,s08,top,row,Gates 36-48,half,RIGHT,RIGHT,1,0.8002,RIGHT
+s08-top-facility,s08,top,facility,Gates 36-48,half,RIGHT,RIGHT,1,5.4611,RIGHT
+s08-bottom-row,s08,bottom,row,Gates 51-57,half,LEFT,LEFT,1,5.4517,LEFT
+s08-bottom-facility,s08,bottom,facility,Gates 51-57,half,LEFT,LEFT,1,5.4587,LEFT
+s09-top-row,s09,top,row,Gate D11,half,RIGHT,RIGHT,1,5.4681,RIGHT
+s09-top-facility,s09,top,facility,Gate D11,half,RIGHT,RIGHT,1,0.743,RIGHT
+s09-bottom-row,s09,bottom,row,Gates D12-18,half,LEFT,RIGHT,0,0.7484,RIGHT
+s09-bottom-facility,s09,bottom,facility,Gates D12-18,half,LEFT,RIGHT,0,0.7586,RIGHT
+s10-top-row,s10,top,row,Temple Univ Center City,half,LEFT,LEFT,1,0.7642,LEFT
+s10-top-facility,s10,top,facility,Temple Univ Center City,half,LEFT,LEFT,1,0.7596,LEFT
+s10-bottom-row,s10,bottom,row,Convention Center District,half,RIGHT,RIGHT,1,0.7561,RIGHT
+s10-bottom-facility,s10,bottom,facility,Convention Center District,half,RIGHT,RIGHT,1,0.7624,RIGHT
+s01-top-row,s01,top,row,Toilets,quarter,LEFT,LEFT,1,0.805,LEFT
+s01-top-facility,s01,top,facility,Toilets,quarter,LEFT,LEFT,1,5.4545,LEFT
+s01-bottom-row,s01,bottom,row,Gates 1-5,quarter,RIGHT,RIGHT,1,5.456,RIGHT
+s01-bottom-facility,s01,bottom,facility,Gates 1-5,quarter,RIGHT,RIGHT,1,5.4587,RIGHT
+s02-top-row,s02,top,row,the escalator,quarter,RIGHT,RIGHT,1,5.4741,RIGHT
+s02-top-facility,s02,top,facility,the escalator,quarter,RIGHT,RIGHT,1,0.773,RIGHT
+s02-bottom-row,s02,bottom,row,AED,quarter,LEFT,RIGHT,0,0.7536,RIGHT
+s02-bottom-facility,s02,bottom,facility,AED,quarter,LEFT,RIGHT,0,0.7689,RIGHT
+s03-top-row,s03,top,row,Gates E01-E19,quarter,LEFT,LEFT,1,0.7601,LEFT
+s03-top-facility,s03,top,facility,Gates E01-E19,quarter,LEFT,LEFT,1,0.7523,LEFT
+s03-bottom-row,s03,bottom,row,Gates E20-E27,quarter,RIGHT,RIGHT,1,0.7545,RIGHT
+s03-bottom-facility,s03,bottom,facility,Gates E20-E27,quarter,RIGHT,RIGHT,1,0.7546,RIGHT
+s04-top-row,s04,top,row,Gates 14 and 15,quarter,LEFT,LEFT,1,0.81,LEFT
+s04-top-facility,s04,top,facility,Gates 14 and 15,quarter,LEFT,LEFT,1,5.4465,LEFT
+s04-bottom-row,s04,bottom,row,Gates 16-17,quarter,RIGHT,RIGHT,1,5.4597,RIGHT
+s04-bottom-facility,s04,bottom,facility,Gates 16-17,quarter,RIGHT,RIGHT,1,5.4535,RIGHT
+s05-top-row,s05,top,row,Gates 01-04,quarter,LEFT,LEFT,1,5.4782,LEFT
+s05-top-facility,s05,top,facility,Gates 01-04,quarter,LEFT,LEFT,1,0.754,LEFT
+s05-bottom-row,s05,bottom,row,Gates 05-33,quarter,RIGHT,RIGHT,1,0.757,RIGHT
+s05-bottom-facility,s05,bottom,facility,Gates 05-33,quarter,RIGHT,RIGHT,1,0.7608,RIGHT
+s06-top-row,s06,top,row,Toilets,quarter,LEFT,RIGHT,0,0.7666,RIGHT
+s06-top-facility,s06,top,facility,Toilets,quarter,LEFT,LEFT,1,0.7602,LEFT
+s06-bottom-row,s06,bottom,row,Receptions A4 to A6,quarter,RIGHT,RIGHT,1,0.7587,RIGHT
+s06-bottom-facility,s06,bottom,facility,Receptions A4 to A6,quarter,RIGHT,RIGHT,1,0.7634,RIGHT
+s07-top-row,s07,top,row,Gates 1-4,quarter,LEFT,RIGHT,0,0.8259,RIGHT
+s07-top-facility,s07,top,facility,Gates 1-4,quarter,LEFT,RIGHT,0,5.4731,RIGHT
+s07-bottom-row,s07,bottom,row,Gates 5-12,quarter,RIGHT,RIGHT,1,5.467,RIGHT
+s07-bottom-facility,s07,bottom,facility,Gates 5-12,quarter,RIGHT,LEFT,0,5.4651,LEFT
+s08-top-row,s08,top,row,Gates 36-48,quarter,RIGHT,RIGHT,1,5.4689,RIGHT
+s08-top-facility,s08,top,facility,Gates 36-48,quarter,RIGHT,RIGHT,1,0.7609,RIGHT
+s08-bottom-row,s08,bottom,row,Gates 51-57,quarter,LEFT,LEFT,1,0.7537,LEFT
+s08-bottom-facility,s08,bottom,facility,Gates 51-57,quarter,LEFT,LEFT,1,0.7607,LEFT
+s09-top-row,s09,top,row,Gate D11,quarter,RIGHT,RIGHT,1,0.7699,RIGHT
+s09-top-facility,s09,top,facility,Gate D11,quarter,RIGHT,RIGHT,1,0.7567,RIGHT
+s09-bottom-row,s09,bottom,row,Gates D12-18,quarter,LEFT,RIGHT,0,0.7539,RIGHT
+s09-bottom-facility,s09,bottom,facility,Gates D12-18,quarter,LEFT,RIGHT,0,0.7624,RIGHT
+s10-top-row,s10,top,row,Temple Univ Center City,quarter,LEFT,RIGHT,0,0.8069,RIGHT
+s10-top-facility,s10,top,facility,Temple Univ Center City,quarter,LEFT,LEFT,1,5.4513,LEFT
+s10-bottom-row,s10,bottom,row,Convention Center District,quarter,RIGHT,RIGHT,1,5.4677,RIGHT
+s10-bottom-facility,s10,bottom,facility,Convention Center District,quarter,RIGHT,RIGHT,1,5.4565,RIGHT

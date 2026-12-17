@@ -1,0 +1,43 @@
+{
+  "sample_id": "s06-bottom-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Receptions A4 to A6 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "2e8119ac1ab385b7b7a7e9eae0a3b210a99a0bf35f7549ed81c92143a144760c",
+  "elapsed_seconds": 0.835071199995582,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797442311,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 293,
+      "total_tokens": 295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-QyrumoWpMr5y5U2vC11dFmaqXjfxjMnY",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 293,
+      "prompt_ms": 769.559,
+      "prompt_per_token_ms": 2.626481228668942,
+      "prompt_per_second": 380.73753929198415,
+      "predicted_n": 2,
+      "predicted_ms": 21.766,
+      "predicted_per_token_ms": 21.766,
+      "predicted_per_second": 45.943214187264545
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sample_id": "s10-top-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Temple Univ Center City on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "90fbc0c95cc362eb737d0f6ec6c241ea46251a3f098810a80cdfe183f29091f8",
+  "elapsed_seconds": 5.45126380000147,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797442433,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 290,
+      "total_tokens": 292,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-cunR2PNWz8fKJCZnF9vMwOTIH6HJecIC",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 290,
+      "prompt_ms": 5414.678,
+      "prompt_per_token_ms": 18.67130344827586,
+      "prompt_per_second": 53.55812478599835,
+      "predicted_n": 2,
+      "predicted_ms": 19.38,
+      "predicted_per_token_ms": 19.38,
+      "predicted_per_second": 51.59958720330238
+    }
+  }
+}

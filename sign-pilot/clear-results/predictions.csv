@@ -1,0 +1,73 @@
+sample_id,sign_id,arrow,task,facility,condition,gold,answer,correct,elapsed_seconds,raw
+s01-top-row,s01,top,row,Toilets,full,LEFT,LEFT,1,1.3992,LEFT
+s01-top-facility,s01,top,facility,Toilets,full,LEFT,LEFT,1,0.8441,LEFT
+s01-bottom-row,s01,bottom,row,Gates 1-5,full,RIGHT,RIGHT,1,0.8,RIGHT
+s01-bottom-facility,s01,bottom,facility,Gates 1-5,full,RIGHT,RIGHT,1,0.7833,RIGHT
+s03-top-row,s03,top,row,Gates E01-E19,full,LEFT,LEFT,1,0.7994,LEFT
+s03-top-facility,s03,top,facility,Gates E01-E19,full,LEFT,LEFT,1,0.8051,LEFT
+s03-bottom-row,s03,bottom,row,Gates E20-E27,full,RIGHT,RIGHT,1,0.7999,RIGHT
+s03-bottom-facility,s03,bottom,facility,Gates E20-E27,full,RIGHT,RIGHT,1,0.8773,RIGHT
+s04-top-row,s04,top,row,Gates 14 and 15,full,LEFT,LEFT,1,0.9087,LEFT
+s04-top-facility,s04,top,facility,Gates 14 and 15,full,LEFT,LEFT,1,0.8403,LEFT
+s04-bottom-row,s04,bottom,row,Gates 16-17,full,RIGHT,RIGHT,1,0.8018,RIGHT
+s04-bottom-facility,s04,bottom,facility,Gates 16-17,full,RIGHT,RIGHT,1,0.7939,RIGHT
+s05-top-row,s05,top,row,Gates 01-04,full,LEFT,LEFT,1,0.8117,LEFT
+s05-top-facility,s05,top,facility,Gates 01-04,full,LEFT,LEFT,1,0.801,LEFT
+s05-bottom-row,s05,bottom,row,Gates 05-33,full,RIGHT,RIGHT,1,0.8362,RIGHT
+s05-bottom-facility,s05,bottom,facility,Gates 05-33,full,RIGHT,RIGHT,1,0.8006,RIGHT
+s06-top-row,s06,top,row,Toilets,full,LEFT,LEFT,1,0.8095,LEFT
+s06-top-facility,s06,top,facility,Toilets,full,LEFT,LEFT,1,0.7955,LEFT
+s06-bottom-row,s06,bottom,row,Receptions A4 to A6,full,RIGHT,RIGHT,1,0.8061,RIGHT
+s06-bottom-facility,s06,bottom,facility,Receptions A4 to A6,full,RIGHT,RIGHT,1,0.8094,RIGHT
+s09-top-row,s09,top,row,Gate D11,full,RIGHT,RIGHT,1,0.8152,RIGHT
+s09-top-facility,s09,top,facility,Gate D11,full,RIGHT,RIGHT,1,0.8056,RIGHT
+s09-bottom-row,s09,bottom,row,Gates D12-18,full,LEFT,LEFT,1,0.8007,LEFT
+s09-bottom-facility,s09,bottom,facility,Gates D12-18,full,LEFT,LEFT,1,0.8159,LEFT
+s01-top-row,s01,top,row,Toilets,half,LEFT,LEFT,1,0.8553,LEFT
+s01-top-facility,s01,top,facility,Toilets,half,LEFT,LEFT,1,0.8383,LEFT
+s01-bottom-row,s01,bottom,row,Gates 1-5,half,RIGHT,RIGHT,1,0.9204,RIGHT
+s01-bottom-facility,s01,bottom,facility,Gates 1-5,half,RIGHT,RIGHT,1,0.8917,RIGHT
+s03-top-row,s03,top,row,Gates E01-E19,half,LEFT,LEFT,1,0.8697,LEFT
+s03-top-facility,s03,top,facility,Gates E01-E19,half,LEFT,LEFT,1,0.7797,LEFT
+s03-bottom-row,s03,bottom,row,Gates E20-E27,half,RIGHT,RIGHT,1,0.7856,RIGHT
+s03-bottom-facility,s03,bottom,facility,Gates E20-E27,half,RIGHT,RIGHT,1,0.8095,RIGHT
+s04-top-row,s04,top,row,Gates 14 and 15,half,LEFT,LEFT,1,0.7923,LEFT
+s04-top-facility,s04,top,facility,Gates 14 and 15,half,LEFT,LEFT,1,0.7958,LEFT
+s04-bottom-row,s04,bottom,row,Gates 16-17,half,RIGHT,RIGHT,1,0.8177,RIGHT
+s04-bottom-facility,s04,bottom,facility,Gates 16-17,half,RIGHT,RIGHT,1,0.8294,RIGHT
+s05-top-row,s05,top,row,Gates 01-04,half,LEFT,RIGHT,0,0.8579,RIGHT
+s05-top-facility,s05,top,facility,Gates 01-04,half,LEFT,LEFT,1,0.8238,LEFT
+s05-bottom-row,s05,bottom,row,Gates 05-33,half,RIGHT,RIGHT,1,0.8216,RIGHT
+s05-bottom-facility,s05,bottom,facility,Gates 05-33,half,RIGHT,RIGHT,1,0.8113,RIGHT
+s06-top-row,s06,top,row,Toilets,half,LEFT,LEFT,1,0.799,LEFT
+s06-top-facility,s06,top,facility,Toilets,half,LEFT,LEFT,1,1.1584,LEFT
+s06-bottom-row,s06,bottom,row,Receptions A4 to A6,half,RIGHT,RIGHT,1,5.9282,RIGHT
+s06-bottom-facility,s06,bottom,facility,Receptions A4 to A6,half,RIGHT,RIGHT,1,5.8362,RIGHT
+s09-top-row,s09,top,row,Gate D11,half,RIGHT,RIGHT,1,5.8442,RIGHT
+s09-top-facility,s09,top,facility,Gate D11,half,RIGHT,RIGHT,1,5.6627,RIGHT
+s09-bottom-row,s09,bottom,row,Gates D12-18,half,LEFT,RIGHT,0,0.8027,RIGHT
+s09-bottom-facility,s09,bottom,facility,Gates D12-18,half,LEFT,RIGHT,0,0.8054,RIGHT
+s01-top-row,s01,top,row,Toilets,quarter,LEFT,LEFT,1,0.8291,LEFT
+s01-top-facility,s01,top,facility,Toilets,quarter,LEFT,LEFT,1,0.8076,LEFT
+s01-bottom-row,s01,bottom,row,Gates 1-5,quarter,RIGHT,RIGHT,1,0.8037,RIGHT
+s01-bottom-facility,s01,bottom,facility,Gates 1-5,quarter,RIGHT,RIGHT,1,0.8141,RIGHT
+s03-top-row,s03,top,row,Gates E01-E19,quarter,LEFT,LEFT,1,0.8391,LEFT
+s03-top-facility,s03,top,facility,Gates E01-E19,quarter,LEFT,LEFT,1,1.1659,LEFT
+s03-bottom-row,s03,bottom,row,Gates E20-E27,quarter,RIGHT,RIGHT,1,5.8744,RIGHT
+s03-bottom-facility,s03,bottom,facility,Gates E20-E27,quarter,RIGHT,RIGHT,1,5.928,RIGHT
+s04-top-row,s04,top,row,Gates 14 and 15,quarter,LEFT,LEFT,1,5.9181,LEFT
+s04-top-facility,s04,top,facility,Gates 14 and 15,quarter,LEFT,LEFT,1,5.7012,LEFT
+s04-bottom-row,s04,bottom,row,Gates 16-17,quarter,RIGHT,RIGHT,1,0.7991,RIGHT
+s04-bottom-facility,s04,bottom,facility,Gates 16-17,quarter,RIGHT,RIGHT,1,0.8088,RIGHT
+s05-top-row,s05,top,row,Gates 01-04,quarter,LEFT,LEFT,1,0.8288,LEFT
+s05-top-facility,s05,top,facility,Gates 01-04,quarter,LEFT,LEFT,1,0.8227,LEFT
+s05-bottom-row,s05,bottom,row,Gates 05-33,quarter,RIGHT,RIGHT,1,0.8123,RIGHT
+s05-bottom-facility,s05,bottom,facility,Gates 05-33,quarter,RIGHT,RIGHT,1,0.8502,RIGHT
+s06-top-row,s06,top,row,Toilets,quarter,LEFT,RIGHT,0,0.8207,RIGHT
+s06-top-facility,s06,top,facility,Toilets,quarter,LEFT,LEFT,1,1.1594,LEFT
+s06-bottom-row,s06,bottom,row,Receptions A4 to A6,quarter,RIGHT,RIGHT,1,5.8468,RIGHT
+s06-bottom-facility,s06,bottom,facility,Receptions A4 to A6,quarter,RIGHT,RIGHT,1,5.8052,RIGHT
+s09-top-row,s09,top,row,Gate D11,quarter,RIGHT,RIGHT,1,5.7546,RIGHT
+s09-top-facility,s09,top,facility,Gate D11,quarter,RIGHT,RIGHT,1,5.5601,RIGHT
+s09-bottom-row,s09,bottom,row,Gates D12-18,quarter,LEFT,RIGHT,0,0.7648,RIGHT
+s09-bottom-facility,s09,bottom,facility,Gates D12-18,quarter,LEFT,RIGHT,0,0.7634,RIGHT

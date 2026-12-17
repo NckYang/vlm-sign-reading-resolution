@@ -1,0 +1,43 @@
+{
+  "sample_id": "s02-bottom-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for AED on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "01106980de67f1a506526ea048a9a3a346c4ae6e71b759baf888b7a533758aed",
+  "elapsed_seconds": 0.8505733999991207,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797442244,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 287,
+      "total_tokens": 289,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-hqaanJ8yYgXLFvvrPIs9Pdx7yWyWNJ4w",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 287,
+      "prompt_ms": 792.349,
+      "prompt_per_token_ms": 2.760797909407666,
+      "prompt_per_second": 362.2141253412322,
+      "predicted_n": 2,
+      "predicted_ms": 20.856,
+      "predicted_per_token_ms": 20.856,
+      "predicted_per_second": 47.94783275795934
+    }
+  }
+}

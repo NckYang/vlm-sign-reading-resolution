@@ -1,0 +1,43 @@
+{
+  "sample_id": "s04-top-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for Gates 14 and 15 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "91ddfa6b239b44b73cc645c875487e678befbbed8b46d988fbd451277bf01dd2",
+  "elapsed_seconds": 0.8402692000017851,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797443614,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 294,
+      "total_tokens": 296,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-MeCD4OGetdfxr5YCb2jRAcWJTBpTA1TO",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 294,
+      "prompt_ms": 793.418,
+      "prompt_per_token_ms": 2.698700680272109,
+      "prompt_per_second": 370.54868934155763,
+      "predicted_n": 2,
+      "predicted_ms": 20.113,
+      "predicted_per_token_ms": 20.113,
+      "predicted_per_second": 49.71908715755979
+    }
+  }
+}

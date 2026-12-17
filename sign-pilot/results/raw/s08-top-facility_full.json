@@ -1,0 +1,43 @@
+{
+  "sample_id": "s08-top-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for Gates 36-48 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "55164669e9dffb71e287b18b8d7f549152650542a97382c07f086eae43e9a9f5",
+  "elapsed_seconds": 0.8226604999945266,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797442263,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 293,
+      "total_tokens": 295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-1klKcrKUVi3R5Cdv5fJ6Nk6O2yWEacN4",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 293,
+      "prompt_ms": 762.837,
+      "prompt_per_token_ms": 2.6035392491467575,
+      "prompt_per_second": 384.0925387730275,
+      "predicted_n": 2,
+      "predicted_ms": 20.843,
+      "predicted_per_token_ms": 20.843,
+      "predicted_per_second": 47.97773832941515
+    }
+  }
+}

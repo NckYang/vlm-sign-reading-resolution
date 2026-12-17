@@ -1,9 +1,0 @@
-sample_id,pair_id,scene_id,condition,gold,answer,correct,elapsed_seconds,raw_answer
-d02-on,d02,c02,full,YES,YES,1,1.5418,YES
-d02-empty,d02,c02,full,NO,NO,1,0.9063,NO
-d03-on,d03,c08,full,YES,YES,1,0.9025,YES
-d03-empty,d03,c08,full,NO,NO,1,0.9234,NO
-d04-on,d04,c10,full,YES,YES,1,0.8963,YES
-d04-empty,d04,c10,full,NO,NO,1,1.0016,NO
-d05-on,d05,scene03,full,YES,YES,1,0.9785,YES
-d05-empty,d05,scene03,full,NO,YES,0,0.8957,YES

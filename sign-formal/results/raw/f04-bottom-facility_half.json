@@ -1,0 +1,43 @@
+{
+  "sample_id": "f04-bottom-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Haus D–E–F–G–H on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "e02fff6147ac92039a01330c6228f7221874518eb2feeb4c3f5fc470a856de44",
+  "elapsed_seconds": 0.753134400001727,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797444904,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 296,
+      "total_tokens": 298,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Qak3SffKf5KFsk5zVnHg4m7VjyqzMaaP",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 296,
+      "prompt_ms": 718.738,
+      "prompt_per_token_ms": 2.428168918918919,
+      "prompt_per_second": 411.832962776422,
+      "predicted_n": 2,
+      "predicted_ms": 18.33,
+      "predicted_per_token_ms": 18.33,
+      "predicted_per_second": 54.55537370430988
+    }
+  }
+}

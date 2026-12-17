@@ -1,0 +1,43 @@
+{
+  "sample_id": "f04-top-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Haus B–C on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "3b5e220572d1addc5f9802c38a0f17d018d184017aee99f88e06d01d359d0c74",
+  "elapsed_seconds": 5.45784580000327,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797445082,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 290,
+      "total_tokens": 292,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-uOAVFBNxvJHkieoUFuxMxDxgGTPKcdMS",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 290,
+      "prompt_ms": 5422.584,
+      "prompt_per_token_ms": 18.698565517241377,
+      "prompt_per_second": 53.480038299083986,
+      "predicted_n": 2,
+      "predicted_ms": 18.153,
+      "predicted_per_token_ms": 18.153,
+      "predicted_per_second": 55.08731339172589
+    }
+  }
+}

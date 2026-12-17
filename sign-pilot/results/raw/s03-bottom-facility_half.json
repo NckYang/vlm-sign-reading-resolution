@@ -1,0 +1,43 @@
+{
+  "sample_id": "s03-bottom-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Gates E20-E27 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "af3779c046969015c3014c9f54a5350c19ab341c47959ec5e22c0e48f7897221",
+  "elapsed_seconds": 0.7998479000016232,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797442282,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 294,
+      "total_tokens": 296,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-nTp8oN5sGPn4Lx7XTK5YzJOW2FWB3R6g",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 294,
+      "prompt_ms": 744.9,
+      "prompt_per_token_ms": 2.533673469387755,
+      "prompt_per_second": 394.6838501812324,
+      "predicted_n": 2,
+      "predicted_ms": 20.113,
+      "predicted_per_token_ms": 20.113,
+      "predicted_per_second": 49.71908715755979
+    }
+  }
+}

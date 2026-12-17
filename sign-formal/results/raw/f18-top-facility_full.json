@@ -1,0 +1,43 @@
+{
+  "sample_id": "f18-top-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for Rooms 801-811 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "5c9fbd90293f53d853224160ebe47679d1e37dee0fc809cdb288933f1c092109",
+  "elapsed_seconds": 0.7830689000038547,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797444846,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 295,
+      "total_tokens": 297,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-dNm4wuWGtVxrJlNCvUMHBdudpavdQbZx",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 295,
+      "prompt_ms": 731.524,
+      "prompt_per_token_ms": 2.479742372881356,
+      "prompt_per_second": 403.2676986674395,
+      "predicted_n": 2,
+      "predicted_ms": 19.219,
+      "predicted_per_token_ms": 19.219,
+      "predicted_per_second": 52.03184348821478
+    }
+  }
+}

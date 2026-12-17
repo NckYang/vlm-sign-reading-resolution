@@ -1,0 +1,21 @@
+resolution,sign_id,arrow,kind,facility,gold,row_answer,facility_answer,row_at_full,facility_at_full
+full,f06,bottom,row_wrong,All other gates,LEFT,RIGHT,LEFT,RIGHT,LEFT
+full,f15,bottom,row_wrong,Rooms 219-234,LEFT,RIGHT,LEFT,RIGHT,LEFT
+full,f20,bottom,row_wrong,Galleries 1 and 2,LEFT,RIGHT,LEFT,RIGHT,LEFT
+half,f13,bottom,row_wrong,Rooms 202-206,LEFT,RIGHT,LEFT,LEFT,LEFT
+half,f14,bottom,row_wrong,Rooms 205-208,LEFT,RIGHT,RIGHT,LEFT,LEFT
+half,f15,bottom,row_wrong,Rooms 219-234,LEFT,RIGHT,LEFT,RIGHT,LEFT
+half,f16,top,row_correct_facility_wrong,Rooms 101-102,LEFT,LEFT,RIGHT,LEFT,LEFT
+half,f17,bottom,row_correct_facility_wrong,Rooms 605-608,LEFT,LEFT,RIGHT,LEFT,LEFT
+half,f20,bottom,row_wrong,Galleries 1 and 2,LEFT,RIGHT,LEFT,RIGHT,LEFT
+quarter,f03,bottom,row_wrong,Gates D6-D8,LEFT,RIGHT,LEFT,LEFT,LEFT
+quarter,f05,bottom,row_wrong,Ferris Wheel,LEFT,RIGHT,LEFT,LEFT,LEFT
+quarter,f06,bottom,row_wrong,All other gates,LEFT,RIGHT,LEFT,RIGHT,LEFT
+quarter,f08,top,row_wrong,Whiteparish,LEFT,RIGHT,LEFT,LEFT,LEFT
+quarter,f10,bottom,row_wrong,Cabinets 1-26,LEFT,RIGHT,LEFT,LEFT,LEFT
+quarter,f12,top,row_correct_facility_wrong,Rooms 301-311,LEFT,LEFT,RIGHT,LEFT,LEFT
+quarter,f13,bottom,row_wrong,Rooms 202-206,LEFT,RIGHT,RIGHT,LEFT,LEFT
+quarter,f14,bottom,row_correct_facility_wrong,Rooms 205-208,LEFT,LEFT,RIGHT,LEFT,LEFT
+quarter,f15,bottom,row_wrong,Rooms 219-234,LEFT,RIGHT,RIGHT,RIGHT,LEFT
+quarter,f16,top,row_correct_facility_wrong,Rooms 101-102,LEFT,LEFT,RIGHT,LEFT,LEFT
+quarter,f17,bottom,row_correct_facility_wrong,Rooms 605-608,LEFT,LEFT,RIGHT,LEFT,LEFT

@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\usepackage{arxiv}
+\usepackage[UTF8,fontset=none,scheme=plain]{ctex}
+\IfFontExistsTF{Microsoft JhengHei}{
+  \setCJKmainfont{Microsoft JhengHei}
+  \setCJKsansfont{Microsoft JhengHei}
+}{
+  \setCJKmainfont[AutoFakeBold=2]{Noto Serif CJK TC}
+  \setCJKsansfont[AutoFakeBold=2]{Noto Sans CJK TC}
+}
+\usepackage{booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\headeright}{HW3 Mini-Thesis}
+\renewcommand{\undertitle}{課程論文初稿}
+\renewcommand{\shorttitle}{影像解析度與 VLM 指標方向判讀}
+\title{降低影像解析度後，VLM 判讀指標方向時會出現哪些錯誤？}
+\author{楊竣凱（112502039）}
+\date{}
+\begin{document}
+\maketitle
+
+\input{contents/abs}
+\input{contents/intro}
+\input{contents/related}
+\input{contents/method}
+\input{contents/exp}
+\input{contents/disc}
+
+\bibliographystyle{unsrt}
+\bibliography{ref}
+\end{document}

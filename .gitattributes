@@ -1,0 +1,10 @@
+# These files are verified by byte-level SHA-256, including their line endings.
+/sign-formal/annotations.csv -text
+/sign-formal/manifest.csv -text
+/sign-formal/PROTOCOL.md -text
+/sign-formal/lock_inputs.py -text
+/sign-pilot/annotations.csv -text
+/sign-pilot/build.py -text
+/sign-pilot/score_signs.py -text
+/pilot/evaluate.py -text
+/pilot/run.ps1 -text

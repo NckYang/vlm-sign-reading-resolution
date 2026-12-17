@@ -1,1 +1,0 @@
-Look at the traffic cone and the tactile paving, the textured strip for pedestrians with visual impairments. Is the base of the traffic cone resting on that tactile paving? Answer with exactly YES or NO.

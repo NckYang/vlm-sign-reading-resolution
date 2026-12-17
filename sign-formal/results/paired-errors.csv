@@ -1,0 +1,4 @@
+resolution,both_correct,row_correct_facility_wrong,row_wrong_facility_correct,both_wrong,facility_change_minus_row_change_pp,bootstrap_lo_pp,bootstrap_hi_pp
+full,37,0,3,0,0.0,0.0,0.0
+half,34,2,3,1,-5.0,-15.0,5.0
+quarter,29,4,5,2,-5.0,-20.0,10.0

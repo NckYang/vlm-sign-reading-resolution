@@ -1,0 +1,43 @@
+{
+  "sample_id": "s04-bottom-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Gates 16-17 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "cfe6c9c9b9c33179b19d6bfa7e983fb96072d2b6784b59ea3cc9e586dbd906f5",
+  "elapsed_seconds": 5.453531000006478,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797442388,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 293,
+      "total_tokens": 295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Mab8XYg2W8YexskPTYCBah8PoOIMzl1l",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 293,
+      "prompt_ms": 5413.392,
+      "prompt_per_token_ms": 18.47574061433447,
+      "prompt_per_second": 54.125029186875814,
+      "predicted_n": 2,
+      "predicted_ms": 19.763,
+      "predicted_per_token_ms": 19.763,
+      "predicted_per_second": 50.59960532307848
+    }
+  }
+}

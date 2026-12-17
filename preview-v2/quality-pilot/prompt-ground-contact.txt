@@ -1,1 +1,0 @@
-Find the traffic cone, then look at the ground directly underneath its base. Is the cone base on the continuous strip of tactile paving with raised parallel ridges? A cone standing on the ordinary pavement beside that strip does not count. Answer with exactly YES or NO.

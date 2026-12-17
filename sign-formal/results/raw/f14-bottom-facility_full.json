@@ -1,0 +1,43 @@
+{
+  "sample_id": "f14-bottom-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for Rooms 205-208 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "34db9210432867569b078db2eeb4c3f095f2d2ba8109c332e9301fe99aa170b4",
+  "elapsed_seconds": 0.7874102000059793,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797444816,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 295,
+      "total_tokens": 297,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-1y0wv9dL5ooz8LPLjiFFdFa9V3jGNlzy",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 295,
+      "prompt_ms": 723.162,
+      "prompt_per_token_ms": 2.4513966101694917,
+      "prompt_per_second": 407.93072644856886,
+      "predicted_n": 2,
+      "predicted_ms": 20.513,
+      "predicted_per_token_ms": 20.513,
+      "predicted_per_second": 48.749573441232386
+    }
+  }
+}

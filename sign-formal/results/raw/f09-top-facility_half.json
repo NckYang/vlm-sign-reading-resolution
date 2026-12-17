@@ -1,0 +1,43 @@
+{
+  "sample_id": "f09-top-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Rooms 3303-3320 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "8e8c0e76aa4873cc4570fa0731160f18dc16f1de2d392c01f90bfe2696d69341",
+  "elapsed_seconds": 5.451592199999141,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797444942,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 297,
+      "total_tokens": 299,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-zaboV7Yf49nesVKj2dq1zphEJro1SzIa",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 297,
+      "prompt_ms": 5414.468,
+      "prompt_per_token_ms": 18.230531986531986,
+      "prompt_per_second": 54.85303449941897,
+      "predicted_n": 2,
+      "predicted_ms": 17.813,
+      "predicted_per_token_ms": 17.813,
+      "predicted_per_second": 56.13877505192837
+    }
+  }
+}

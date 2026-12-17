@@ -1,0 +1,43 @@
+{
+  "sample_id": "f13-top-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for Room 201 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "05fd8f49df1c4284bfb89a3d270a7f9ee81e4437b1745c605a63be7e81a2229e",
+  "elapsed_seconds": 0.7779265999997733,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797444811,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 291,
+      "total_tokens": 293,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-8EUhuGt8pHfKHcWNchd1hzPsSFBLWUqq",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 291,
+      "prompt_ms": 723.053,
+      "prompt_per_token_ms": 2.4847182130584193,
+      "prompt_per_second": 402.460123946654,
+      "predicted_n": 2,
+      "predicted_ms": 19.813,
+      "predicted_per_token_ms": 19.813,
+      "predicted_per_second": 50.47191238076011
+    }
+  }
+}

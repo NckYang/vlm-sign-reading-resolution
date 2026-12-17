@@ -1,0 +1,43 @@
+{
+  "sample_id": "f20-top-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Gallery 3 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "157fe46d6e6b6d75e15ac8173a524cf32b13dd5643163dd461f30e3f8f0e35d6",
+  "elapsed_seconds": 0.7679174000004423,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797445239,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 289,
+      "total_tokens": 291,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-2xWde6JXRP6aLvANnr4hDMM6Wcma7iQt",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 289,
+      "prompt_ms": 717.099,
+      "prompt_per_token_ms": 2.481311418685121,
+      "prompt_per_second": 403.01269420261355,
+      "predicted_n": 2,
+      "predicted_ms": 19.318,
+      "predicted_per_token_ms": 19.318,
+      "predicted_per_second": 51.7651930841702
+    }
+  }
+}

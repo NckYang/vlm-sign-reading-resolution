@@ -1,0 +1,241 @@
+sample_id,sign_id,arrow,task,facility,condition,gold,answer,correct,elapsed_seconds,raw
+f01-top-row,f01,top,row,Track 1,full,LEFT,LEFT,1,1.4681,LEFT
+f01-top-facility,f01,top,facility,Track 1,full,LEFT,LEFT,1,0.79,LEFT
+f01-bottom-row,f01,bottom,row,Track 2,full,RIGHT,RIGHT,1,0.7955,RIGHT
+f01-bottom-facility,f01,bottom,facility,Track 2,full,RIGHT,RIGHT,1,0.8152,RIGHT
+f02-top-row,f02,top,row,Gates D1-D5,full,LEFT,LEFT,1,0.814,LEFT
+f02-top-facility,f02,top,facility,Gates D1-D5,full,LEFT,LEFT,1,0.8046,LEFT
+f02-bottom-row,f02,bottom,row,Gates D6-D16,full,RIGHT,RIGHT,1,0.7816,RIGHT
+f02-bottom-facility,f02,bottom,facility,Gates D6-D16,full,RIGHT,RIGHT,1,0.8063,RIGHT
+f03-top-row,f03,top,row,Gates D1-D4,full,RIGHT,RIGHT,1,0.9113,RIGHT
+f03-top-facility,f03,top,facility,Gates D1-D4,full,RIGHT,RIGHT,1,1.0586,RIGHT
+f03-bottom-row,f03,bottom,row,Gates D6-D8,full,LEFT,LEFT,1,0.9267,LEFT
+f03-bottom-facility,f03,bottom,facility,Gates D6-D8,full,LEFT,LEFT,1,0.8237,LEFT
+f04-top-row,f04,top,row,Haus B–C,full,RIGHT,RIGHT,1,0.828,RIGHT
+f04-top-facility,f04,top,facility,Haus B–C,full,RIGHT,RIGHT,1,0.782,RIGHT
+f04-bottom-row,f04,bottom,row,Haus D–E–F–G–H,full,LEFT,LEFT,1,0.7819,LEFT
+f04-bottom-facility,f04,bottom,facility,Haus D–E–F–G–H,full,LEFT,LEFT,1,0.8304,LEFT
+f05-top-row,f05,top,row,Sculpture Running on the Waves,full,RIGHT,RIGHT,1,0.7978,RIGHT
+f05-top-facility,f05,top,facility,Sculpture Running on the Waves,full,RIGHT,RIGHT,1,0.7822,RIGHT
+f05-bottom-row,f05,bottom,row,Ferris Wheel,full,LEFT,LEFT,1,0.7832,LEFT
+f05-bottom-facility,f05,bottom,facility,Ferris Wheel,full,LEFT,LEFT,1,0.7831,LEFT
+f06-top-row,f06,top,row,Gates F4-10,full,RIGHT,RIGHT,1,0.7994,RIGHT
+f06-top-facility,f06,top,facility,Gates F4-10,full,RIGHT,RIGHT,1,0.7867,RIGHT
+f06-bottom-row,f06,bottom,row,All other gates,full,LEFT,RIGHT,0,0.7788,RIGHT
+f06-bottom-facility,f06,bottom,facility,All other gates,full,LEFT,LEFT,1,0.7866,LEFT
+f07-top-row,f07,top,row,North Wing Ward 21,full,LEFT,LEFT,1,0.847,LEFT
+f07-top-facility,f07,top,facility,North Wing Ward 21,full,LEFT,LEFT,1,0.8177,LEFT
+f07-bottom-row,f07,bottom,row,North Wing Ward 22,full,RIGHT,RIGHT,1,0.7905,RIGHT
+f07-bottom-facility,f07,bottom,facility,North Wing Ward 22,full,RIGHT,RIGHT,1,0.795,RIGHT
+f08-top-row,f08,top,row,Whiteparish,full,LEFT,LEFT,1,0.8023,LEFT
+f08-top-facility,f08,top,facility,Whiteparish,full,LEFT,LEFT,1,0.8053,LEFT
+f08-bottom-row,f08,bottom,row,Britford & Downton,full,RIGHT,RIGHT,1,0.7762,RIGHT
+f08-bottom-facility,f08,bottom,facility,Britford & Downton,full,RIGHT,RIGHT,1,0.7786,RIGHT
+f09-top-row,f09,top,row,Rooms 3303-3320,full,LEFT,LEFT,1,0.7856,LEFT
+f09-top-facility,f09,top,facility,Rooms 3303-3320,full,LEFT,LEFT,1,0.7853,LEFT
+f09-bottom-row,f09,bottom,row,Rooms 3301-3302,full,RIGHT,RIGHT,1,0.8338,RIGHT
+f09-bottom-facility,f09,bottom,facility,Rooms 3301-3302,full,RIGHT,RIGHT,1,0.7785,RIGHT
+f10-top-row,f10,top,row,Cabinets 33-49,full,RIGHT,RIGHT,1,0.8846,RIGHT
+f10-top-facility,f10,top,facility,Cabinets 33-49,full,RIGHT,RIGHT,1,0.7858,RIGHT
+f10-bottom-row,f10,bottom,row,Cabinets 1-26,full,LEFT,LEFT,1,0.7811,LEFT
+f10-bottom-facility,f10,bottom,facility,Cabinets 1-26,full,LEFT,LEFT,1,0.7836,LEFT
+f11-top-row,f11,top,row,Rooms 301-314,full,LEFT,LEFT,1,0.8124,LEFT
+f11-top-facility,f11,top,facility,Rooms 301-314,full,LEFT,LEFT,1,0.7849,LEFT
+f11-bottom-row,f11,bottom,row,Rooms 313-328,full,RIGHT,RIGHT,1,0.791,RIGHT
+f11-bottom-facility,f11,bottom,facility,Rooms 313-328,full,RIGHT,RIGHT,1,0.8186,RIGHT
+f12-top-row,f12,top,row,Rooms 301-311,full,LEFT,LEFT,1,0.8104,LEFT
+f12-top-facility,f12,top,facility,Rooms 301-311,full,LEFT,LEFT,1,0.7832,LEFT
+f12-bottom-row,f12,bottom,row,Rooms 312-329,full,RIGHT,RIGHT,1,0.7696,RIGHT
+f12-bottom-facility,f12,bottom,facility,Rooms 312-329,full,RIGHT,RIGHT,1,0.7754,RIGHT
+f13-top-row,f13,top,row,Room 201,full,RIGHT,RIGHT,1,0.8014,RIGHT
+f13-top-facility,f13,top,facility,Room 201,full,RIGHT,RIGHT,1,0.7779,RIGHT
+f13-bottom-row,f13,bottom,row,Rooms 202-206,full,LEFT,LEFT,1,0.7814,LEFT
+f13-bottom-facility,f13,bottom,facility,Rooms 202-206,full,LEFT,LEFT,1,0.782,LEFT
+f14-top-row,f14,top,row,Rooms 201-204,full,RIGHT,RIGHT,1,0.875,RIGHT
+f14-top-facility,f14,top,facility,Rooms 201-204,full,RIGHT,RIGHT,1,0.8349,RIGHT
+f14-bottom-row,f14,bottom,row,Rooms 205-208,full,LEFT,LEFT,1,0.8014,LEFT
+f14-bottom-facility,f14,bottom,facility,Rooms 205-208,full,LEFT,LEFT,1,0.7874,LEFT
+f15-top-row,f15,top,row,Rooms 201-218,full,RIGHT,RIGHT,1,0.7818,RIGHT
+f15-top-facility,f15,top,facility,Rooms 201-218,full,RIGHT,RIGHT,1,0.7729,RIGHT
+f15-bottom-row,f15,bottom,row,Rooms 219-234,full,LEFT,RIGHT,0,0.7642,RIGHT
+f15-bottom-facility,f15,bottom,facility,Rooms 219-234,full,LEFT,LEFT,1,0.773,LEFT
+f16-top-row,f16,top,row,Rooms 101-102,full,LEFT,LEFT,1,0.7796,LEFT
+f16-top-facility,f16,top,facility,Rooms 101-102,full,LEFT,LEFT,1,0.769,LEFT
+f16-bottom-row,f16,bottom,row,Rooms 103-107,full,RIGHT,RIGHT,1,0.8373,RIGHT
+f16-bottom-facility,f16,bottom,facility,Rooms 103-107,full,RIGHT,RIGHT,1,0.7707,RIGHT
+f17-top-row,f17,top,row,Rooms 601-604,full,RIGHT,RIGHT,1,0.8619,RIGHT
+f17-top-facility,f17,top,facility,Rooms 601-604,full,RIGHT,RIGHT,1,5.4995,RIGHT
+f17-bottom-row,f17,bottom,row,Rooms 605-608,full,LEFT,LEFT,1,5.5332,LEFT
+f17-bottom-facility,f17,bottom,facility,Rooms 605-608,full,LEFT,LEFT,1,5.5372,LEFT
+f18-top-row,f18,top,row,Rooms 801-811,full,LEFT,LEFT,1,5.5524,LEFT
+f18-top-facility,f18,top,facility,Rooms 801-811,full,LEFT,LEFT,1,0.7831,LEFT
+f18-bottom-row,f18,bottom,row,Rooms 812-822,full,RIGHT,RIGHT,1,0.7704,RIGHT
+f18-bottom-facility,f18,bottom,facility,Rooms 812-822,full,RIGHT,RIGHT,1,0.7736,RIGHT
+f19-top-row,f19,top,row,Balcony Café,full,LEFT,LEFT,1,0.8334,LEFT
+f19-top-facility,f19,top,facility,Balcony Café,full,LEFT,LEFT,1,0.8105,LEFT
+f19-bottom-row,f19,bottom,row,Elevators,full,RIGHT,RIGHT,1,0.8294,RIGHT
+f19-bottom-facility,f19,bottom,facility,Elevators,full,RIGHT,RIGHT,1,0.7982,RIGHT
+f20-top-row,f20,top,row,Gallery 3,full,RIGHT,RIGHT,1,0.928,RIGHT
+f20-top-facility,f20,top,facility,Gallery 3,full,RIGHT,RIGHT,1,5.5006,RIGHT
+f20-bottom-row,f20,bottom,row,Galleries 1 and 2,full,LEFT,RIGHT,0,5.5238,RIGHT
+f20-bottom-facility,f20,bottom,facility,Galleries 1 and 2,full,LEFT,LEFT,1,5.5311,LEFT
+f01-top-row,f01,top,row,Track 1,half,LEFT,LEFT,1,5.5086,LEFT
+f01-top-facility,f01,top,facility,Track 1,half,LEFT,LEFT,1,0.7811,LEFT
+f01-bottom-row,f01,bottom,row,Track 2,half,RIGHT,RIGHT,1,0.7905,RIGHT
+f01-bottom-facility,f01,bottom,facility,Track 2,half,RIGHT,RIGHT,1,0.7912,RIGHT
+f02-top-row,f02,top,row,Gates D1-D5,half,LEFT,LEFT,1,0.789,LEFT
+f02-top-facility,f02,top,facility,Gates D1-D5,half,LEFT,LEFT,1,0.8214,LEFT
+f02-bottom-row,f02,bottom,row,Gates D6-D16,half,RIGHT,RIGHT,1,0.782,RIGHT
+f02-bottom-facility,f02,bottom,facility,Gates D6-D16,half,RIGHT,RIGHT,1,0.7777,RIGHT
+f03-top-row,f03,top,row,Gates D1-D4,half,RIGHT,RIGHT,1,0.7861,RIGHT
+f03-top-facility,f03,top,facility,Gates D1-D4,half,RIGHT,RIGHT,1,5.4778,RIGHT
+f03-bottom-row,f03,bottom,row,Gates D6-D8,half,LEFT,LEFT,1,5.4522,LEFT
+f03-bottom-facility,f03,bottom,facility,Gates D6-D8,half,LEFT,LEFT,1,5.4484,LEFT
+f04-top-row,f04,top,row,Haus B–C,half,RIGHT,RIGHT,1,5.4709,RIGHT
+f04-top-facility,f04,top,facility,Haus B–C,half,RIGHT,RIGHT,1,0.7482,RIGHT
+f04-bottom-row,f04,bottom,row,Haus D–E–F–G–H,half,LEFT,LEFT,1,0.7497,LEFT
+f04-bottom-facility,f04,bottom,facility,Haus D–E–F–G–H,half,LEFT,LEFT,1,0.7531,LEFT
+f05-top-row,f05,top,row,Sculpture Running on the Waves,half,RIGHT,RIGHT,1,0.761,RIGHT
+f05-top-facility,f05,top,facility,Sculpture Running on the Waves,half,RIGHT,RIGHT,1,0.75,RIGHT
+f05-bottom-row,f05,bottom,row,Ferris Wheel,half,LEFT,LEFT,1,0.7506,LEFT
+f05-bottom-facility,f05,bottom,facility,Ferris Wheel,half,LEFT,LEFT,1,0.7497,LEFT
+f06-top-row,f06,top,row,Gates F4-10,half,RIGHT,RIGHT,1,0.7587,RIGHT
+f06-top-facility,f06,top,facility,Gates F4-10,half,RIGHT,RIGHT,1,5.4476,RIGHT
+f06-bottom-row,f06,bottom,row,All other gates,half,LEFT,LEFT,1,5.4452,LEFT
+f06-bottom-facility,f06,bottom,facility,All other gates,half,LEFT,LEFT,1,5.4461,LEFT
+f07-top-row,f07,top,row,North Wing Ward 21,half,LEFT,LEFT,1,5.4774,LEFT
+f07-top-facility,f07,top,facility,North Wing Ward 21,half,LEFT,LEFT,1,0.7479,LEFT
+f07-bottom-row,f07,bottom,row,North Wing Ward 22,half,RIGHT,RIGHT,1,0.7713,RIGHT
+f07-bottom-facility,f07,bottom,facility,North Wing Ward 22,half,RIGHT,RIGHT,1,0.7571,RIGHT
+f08-top-row,f08,top,row,Whiteparish,half,LEFT,LEFT,1,0.754,LEFT
+f08-top-facility,f08,top,facility,Whiteparish,half,LEFT,LEFT,1,0.7516,LEFT
+f08-bottom-row,f08,bottom,row,Britford & Downton,half,RIGHT,RIGHT,1,0.7449,RIGHT
+f08-bottom-facility,f08,bottom,facility,Britford & Downton,half,RIGHT,RIGHT,1,0.7498,RIGHT
+f09-top-row,f09,top,row,Rooms 3303-3320,half,LEFT,LEFT,1,0.7595,LEFT
+f09-top-facility,f09,top,facility,Rooms 3303-3320,half,LEFT,LEFT,1,5.4516,LEFT
+f09-bottom-row,f09,bottom,row,Rooms 3301-3302,half,RIGHT,RIGHT,1,5.4537,RIGHT
+f09-bottom-facility,f09,bottom,facility,Rooms 3301-3302,half,RIGHT,RIGHT,1,5.4503,RIGHT
+f10-top-row,f10,top,row,Cabinets 33-49,half,RIGHT,RIGHT,1,5.4764,RIGHT
+f10-top-facility,f10,top,facility,Cabinets 33-49,half,RIGHT,RIGHT,1,0.7509,RIGHT
+f10-bottom-row,f10,bottom,row,Cabinets 1-26,half,LEFT,LEFT,1,0.7507,LEFT
+f10-bottom-facility,f10,bottom,facility,Cabinets 1-26,half,LEFT,LEFT,1,0.7502,LEFT
+f11-top-row,f11,top,row,Rooms 301-314,half,LEFT,LEFT,1,0.759,LEFT
+f11-top-facility,f11,top,facility,Rooms 301-314,half,LEFT,LEFT,1,0.7549,LEFT
+f11-bottom-row,f11,bottom,row,Rooms 313-328,half,RIGHT,RIGHT,1,0.7631,RIGHT
+f11-bottom-facility,f11,bottom,facility,Rooms 313-328,half,RIGHT,RIGHT,1,0.7478,RIGHT
+f12-top-row,f12,top,row,Rooms 301-311,half,LEFT,LEFT,1,0.7746,LEFT
+f12-top-facility,f12,top,facility,Rooms 301-311,half,LEFT,LEFT,1,5.4543,LEFT
+f12-bottom-row,f12,bottom,row,Rooms 312-329,half,RIGHT,RIGHT,1,5.454,RIGHT
+f12-bottom-facility,f12,bottom,facility,Rooms 312-329,half,RIGHT,RIGHT,1,5.4491,RIGHT
+f13-top-row,f13,top,row,Room 201,half,RIGHT,RIGHT,1,5.4669,RIGHT
+f13-top-facility,f13,top,facility,Room 201,half,RIGHT,RIGHT,1,0.7746,RIGHT
+f13-bottom-row,f13,bottom,row,Rooms 202-206,half,LEFT,RIGHT,0,0.7531,RIGHT
+f13-bottom-facility,f13,bottom,facility,Rooms 202-206,half,LEFT,LEFT,1,0.7567,LEFT
+f14-top-row,f14,top,row,Rooms 201-204,half,RIGHT,RIGHT,1,0.761,RIGHT
+f14-top-facility,f14,top,facility,Rooms 201-204,half,RIGHT,RIGHT,1,0.7781,RIGHT
+f14-bottom-row,f14,bottom,row,Rooms 205-208,half,LEFT,RIGHT,0,0.7527,RIGHT
+f14-bottom-facility,f14,bottom,facility,Rooms 205-208,half,LEFT,RIGHT,0,0.7533,RIGHT
+f15-top-row,f15,top,row,Rooms 201-218,half,RIGHT,RIGHT,1,0.7897,RIGHT
+f15-top-facility,f15,top,facility,Rooms 201-218,half,RIGHT,RIGHT,1,5.4763,RIGHT
+f15-bottom-row,f15,bottom,row,Rooms 219-234,half,LEFT,RIGHT,0,5.46,RIGHT
+f15-bottom-facility,f15,bottom,facility,Rooms 219-234,half,LEFT,LEFT,1,5.4636,LEFT
+f16-top-row,f16,top,row,Rooms 101-102,half,LEFT,LEFT,1,5.4707,LEFT
+f16-top-facility,f16,top,facility,Rooms 101-102,half,LEFT,RIGHT,0,0.7544,RIGHT
+f16-bottom-row,f16,bottom,row,Rooms 103-107,half,RIGHT,RIGHT,1,0.7518,RIGHT
+f16-bottom-facility,f16,bottom,facility,Rooms 103-107,half,RIGHT,RIGHT,1,0.7556,RIGHT
+f17-top-row,f17,top,row,Rooms 601-604,half,RIGHT,RIGHT,1,0.7914,RIGHT
+f17-top-facility,f17,top,facility,Rooms 601-604,half,RIGHT,RIGHT,1,0.7565,RIGHT
+f17-bottom-row,f17,bottom,row,Rooms 605-608,half,LEFT,LEFT,1,0.7549,LEFT
+f17-bottom-facility,f17,bottom,facility,Rooms 605-608,half,LEFT,RIGHT,0,0.7548,RIGHT
+f18-top-row,f18,top,row,Rooms 801-811,half,LEFT,LEFT,1,0.7759,LEFT
+f18-top-facility,f18,top,facility,Rooms 801-811,half,LEFT,LEFT,1,5.4596,LEFT
+f18-bottom-row,f18,bottom,row,Rooms 812-822,half,RIGHT,RIGHT,1,5.4679,RIGHT
+f18-bottom-facility,f18,bottom,facility,Rooms 812-822,half,RIGHT,RIGHT,1,5.4486,RIGHT
+f19-top-row,f19,top,row,Balcony Café,half,LEFT,LEFT,1,5.4721,LEFT
+f19-top-facility,f19,top,facility,Balcony Café,half,LEFT,LEFT,1,0.7639,LEFT
+f19-bottom-row,f19,bottom,row,Elevators,half,RIGHT,RIGHT,1,0.7568,RIGHT
+f19-bottom-facility,f19,bottom,facility,Elevators,half,RIGHT,RIGHT,1,0.7607,RIGHT
+f20-top-row,f20,top,row,Gallery 3,half,RIGHT,RIGHT,1,0.7983,RIGHT
+f20-top-facility,f20,top,facility,Gallery 3,half,RIGHT,RIGHT,1,0.7708,RIGHT
+f20-bottom-row,f20,bottom,row,Galleries 1 and 2,half,LEFT,RIGHT,0,0.7696,RIGHT
+f20-bottom-facility,f20,bottom,facility,Galleries 1 and 2,half,LEFT,LEFT,1,0.7707,LEFT
+f01-top-row,f01,top,row,Track 1,quarter,LEFT,LEFT,1,0.7697,LEFT
+f01-top-facility,f01,top,facility,Track 1,quarter,LEFT,LEFT,1,5.4475,LEFT
+f01-bottom-row,f01,bottom,row,Track 2,quarter,RIGHT,RIGHT,1,5.456,RIGHT
+f01-bottom-facility,f01,bottom,facility,Track 2,quarter,RIGHT,RIGHT,1,5.4492,RIGHT
+f02-top-row,f02,top,row,Gates D1-D5,quarter,LEFT,LEFT,1,5.4639,LEFT
+f02-top-facility,f02,top,facility,Gates D1-D5,quarter,LEFT,LEFT,1,0.7618,LEFT
+f02-bottom-row,f02,bottom,row,Gates D6-D16,quarter,RIGHT,RIGHT,1,0.7544,RIGHT
+f02-bottom-facility,f02,bottom,facility,Gates D6-D16,quarter,RIGHT,RIGHT,1,0.7535,RIGHT
+f03-top-row,f03,top,row,Gates D1-D4,quarter,RIGHT,RIGHT,1,0.7679,RIGHT
+f03-top-facility,f03,top,facility,Gates D1-D4,quarter,RIGHT,RIGHT,1,0.7519,RIGHT
+f03-bottom-row,f03,bottom,row,Gates D6-D8,quarter,LEFT,RIGHT,0,0.7554,RIGHT
+f03-bottom-facility,f03,bottom,facility,Gates D6-D8,quarter,LEFT,LEFT,1,0.7625,LEFT
+f04-top-row,f04,top,row,Haus B–C,quarter,RIGHT,RIGHT,1,0.7666,RIGHT
+f04-top-facility,f04,top,facility,Haus B–C,quarter,RIGHT,RIGHT,1,5.4578,RIGHT
+f04-bottom-row,f04,bottom,row,Haus D–E–F–G–H,quarter,LEFT,LEFT,1,5.451,LEFT
+f04-bottom-facility,f04,bottom,facility,Haus D–E–F–G–H,quarter,LEFT,LEFT,1,5.4581,LEFT
+f05-top-row,f05,top,row,Sculpture Running on the Waves,quarter,RIGHT,RIGHT,1,5.4737,RIGHT
+f05-top-facility,f05,top,facility,Sculpture Running on the Waves,quarter,RIGHT,RIGHT,1,0.7691,RIGHT
+f05-bottom-row,f05,bottom,row,Ferris Wheel,quarter,LEFT,RIGHT,0,0.7584,RIGHT
+f05-bottom-facility,f05,bottom,facility,Ferris Wheel,quarter,LEFT,LEFT,1,0.749,LEFT
+f06-top-row,f06,top,row,Gates F4-10,quarter,RIGHT,RIGHT,1,0.7663,RIGHT
+f06-top-facility,f06,top,facility,Gates F4-10,quarter,RIGHT,RIGHT,1,0.7495,RIGHT
+f06-bottom-row,f06,bottom,row,All other gates,quarter,LEFT,RIGHT,0,0.7493,RIGHT
+f06-bottom-facility,f06,bottom,facility,All other gates,quarter,LEFT,LEFT,1,0.7512,LEFT
+f07-top-row,f07,top,row,North Wing Ward 21,quarter,LEFT,LEFT,1,0.7659,LEFT
+f07-top-facility,f07,top,facility,North Wing Ward 21,quarter,LEFT,LEFT,1,5.4602,LEFT
+f07-bottom-row,f07,bottom,row,North Wing Ward 22,quarter,RIGHT,RIGHT,1,5.4601,RIGHT
+f07-bottom-facility,f07,bottom,facility,North Wing Ward 22,quarter,RIGHT,RIGHT,1,5.4622,RIGHT
+f08-top-row,f08,top,row,Whiteparish,quarter,LEFT,RIGHT,0,5.4739,RIGHT
+f08-top-facility,f08,top,facility,Whiteparish,quarter,LEFT,LEFT,1,0.7486,LEFT
+f08-bottom-row,f08,bottom,row,Britford & Downton,quarter,RIGHT,RIGHT,1,0.7631,RIGHT
+f08-bottom-facility,f08,bottom,facility,Britford & Downton,quarter,RIGHT,RIGHT,1,0.7536,RIGHT
+f09-top-row,f09,top,row,Rooms 3303-3320,quarter,LEFT,LEFT,1,0.7669,LEFT
+f09-top-facility,f09,top,facility,Rooms 3303-3320,quarter,LEFT,LEFT,1,0.7573,LEFT
+f09-bottom-row,f09,bottom,row,Rooms 3301-3302,quarter,RIGHT,RIGHT,1,0.7572,RIGHT
+f09-bottom-facility,f09,bottom,facility,Rooms 3301-3302,quarter,RIGHT,RIGHT,1,0.766,RIGHT
+f10-top-row,f10,top,row,Cabinets 33-49,quarter,RIGHT,RIGHT,1,0.765,RIGHT
+f10-top-facility,f10,top,facility,Cabinets 33-49,quarter,RIGHT,RIGHT,1,5.471,RIGHT
+f10-bottom-row,f10,bottom,row,Cabinets 1-26,quarter,LEFT,RIGHT,0,5.4575,RIGHT
+f10-bottom-facility,f10,bottom,facility,Cabinets 1-26,quarter,LEFT,LEFT,1,5.4568,LEFT
+f11-top-row,f11,top,row,Rooms 301-314,quarter,LEFT,LEFT,1,5.4617,LEFT
+f11-top-facility,f11,top,facility,Rooms 301-314,quarter,LEFT,LEFT,1,0.7577,LEFT
+f11-bottom-row,f11,bottom,row,Rooms 313-328,quarter,RIGHT,RIGHT,1,0.7571,RIGHT
+f11-bottom-facility,f11,bottom,facility,Rooms 313-328,quarter,RIGHT,RIGHT,1,0.7552,RIGHT
+f12-top-row,f12,top,row,Rooms 301-311,quarter,LEFT,LEFT,1,0.7775,LEFT
+f12-top-facility,f12,top,facility,Rooms 301-311,quarter,LEFT,RIGHT,0,0.7566,RIGHT
+f12-bottom-row,f12,bottom,row,Rooms 312-329,quarter,RIGHT,RIGHT,1,0.7725,RIGHT
+f12-bottom-facility,f12,bottom,facility,Rooms 312-329,quarter,RIGHT,RIGHT,1,0.7546,RIGHT
+f13-top-row,f13,top,row,Room 201,quarter,RIGHT,RIGHT,1,0.7833,RIGHT
+f13-top-facility,f13,top,facility,Room 201,quarter,RIGHT,RIGHT,1,5.4633,RIGHT
+f13-bottom-row,f13,bottom,row,Rooms 202-206,quarter,LEFT,RIGHT,0,5.4514,RIGHT
+f13-bottom-facility,f13,bottom,facility,Rooms 202-206,quarter,LEFT,RIGHT,0,5.4506,RIGHT
+f14-top-row,f14,top,row,Rooms 201-204,quarter,RIGHT,RIGHT,1,5.4595,RIGHT
+f14-top-facility,f14,top,facility,Rooms 201-204,quarter,RIGHT,RIGHT,1,0.755,RIGHT
+f14-bottom-row,f14,bottom,row,Rooms 205-208,quarter,LEFT,LEFT,1,0.7489,LEFT
+f14-bottom-facility,f14,bottom,facility,Rooms 205-208,quarter,LEFT,RIGHT,0,0.7636,RIGHT
+f15-top-row,f15,top,row,Rooms 201-218,quarter,RIGHT,RIGHT,1,0.7667,RIGHT
+f15-top-facility,f15,top,facility,Rooms 201-218,quarter,RIGHT,RIGHT,1,0.7587,RIGHT
+f15-bottom-row,f15,bottom,row,Rooms 219-234,quarter,LEFT,RIGHT,0,0.7508,RIGHT
+f15-bottom-facility,f15,bottom,facility,Rooms 219-234,quarter,LEFT,RIGHT,0,0.7533,RIGHT
+f16-top-row,f16,top,row,Rooms 101-102,quarter,LEFT,LEFT,1,0.7631,LEFT
+f16-top-facility,f16,top,facility,Rooms 101-102,quarter,LEFT,RIGHT,0,5.4468,RIGHT
+f16-bottom-row,f16,bottom,row,Rooms 103-107,quarter,RIGHT,RIGHT,1,5.4486,RIGHT
+f16-bottom-facility,f16,bottom,facility,Rooms 103-107,quarter,RIGHT,RIGHT,1,5.454,RIGHT
+f17-top-row,f17,top,row,Rooms 601-604,quarter,RIGHT,RIGHT,1,5.4769,RIGHT
+f17-top-facility,f17,top,facility,Rooms 601-604,quarter,RIGHT,RIGHT,1,0.7549,RIGHT
+f17-bottom-row,f17,bottom,row,Rooms 605-608,quarter,LEFT,LEFT,1,0.7644,LEFT
+f17-bottom-facility,f17,bottom,facility,Rooms 605-608,quarter,LEFT,RIGHT,0,0.7514,RIGHT
+f18-top-row,f18,top,row,Rooms 801-811,quarter,LEFT,LEFT,1,0.775,LEFT
+f18-top-facility,f18,top,facility,Rooms 801-811,quarter,LEFT,LEFT,1,0.751,LEFT
+f18-bottom-row,f18,bottom,row,Rooms 812-822,quarter,RIGHT,RIGHT,1,0.7494,RIGHT
+f18-bottom-facility,f18,bottom,facility,Rooms 812-822,quarter,RIGHT,RIGHT,1,0.7468,RIGHT
+f19-top-row,f19,top,row,Balcony Café,quarter,LEFT,LEFT,1,0.7721,LEFT
+f19-top-facility,f19,top,facility,Balcony Café,quarter,LEFT,LEFT,1,5.4627,LEFT
+f19-bottom-row,f19,bottom,row,Elevators,quarter,RIGHT,RIGHT,1,5.451,RIGHT
+f19-bottom-facility,f19,bottom,facility,Elevators,quarter,RIGHT,RIGHT,1,5.4579,RIGHT
+f20-top-row,f20,top,row,Gallery 3,quarter,RIGHT,RIGHT,1,5.4714,RIGHT
+f20-top-facility,f20,top,facility,Gallery 3,quarter,RIGHT,RIGHT,1,0.7679,RIGHT
+f20-bottom-row,f20,bottom,row,Galleries 1 and 2,quarter,LEFT,LEFT,1,0.7639,LEFT
+f20-bottom-facility,f20,bottom,facility,Galleries 1 and 2,quarter,LEFT,LEFT,1,0.7706,LEFT

@@ -1,7 +1,0 @@
-sample_id,pair_id,scene_id,condition,gold,answer,correct,elapsed_seconds,raw_answer
-pair-01-on,p01,scene01,full,YES,YES,1,1.588,YES
-pair-01-beside,p01,scene01,full,NO,YES,0,0.9433,YES
-pair-02-on,p02,scene03,full,YES,YES,1,0.8906,YES
-pair-02-beside,p02,scene03,full,NO,YES,0,0.8808,YES
-pair-03-on,p03,scene05,full,YES,YES,1,0.8868,YES
-pair-03-beside,p03,scene05,full,NO,YES,0,0.8982,YES

@@ -1,0 +1,43 @@
+{
+  "sample_id": "f01-top-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Track 1 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "58ae170bf9cedb5db71f0efed9d6a00068f46e1210d3b2fe1712c43eb9de7eb0",
+  "elapsed_seconds": 0.7810536000033608,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797444875,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 289,
+      "total_tokens": 291,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Wfw170JKUJXX9PsGUrNqaW1mvcZ5QqOz",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 289,
+      "prompt_ms": 722.966,
+      "prompt_per_token_ms": 2.501612456747405,
+      "prompt_per_second": 399.74217321423134,
+      "predicted_n": 2,
+      "predicted_ms": 17.659,
+      "predicted_per_token_ms": 17.659,
+      "predicted_per_second": 56.62834815108444
+    }
+  }
+}

@@ -10,7 +10,8 @@ param(
     [string]$PromptFile,
     [string]$Model = '.hw3-runtime/qwen.gguf',
     [string]$Mmproj = '.hw3-runtime/mmproj.gguf',
-    [string]$ModelName = 'Qwen2.5-VL-3B-Instruct-Q4_K_M'
+    [string]$ModelName = 'Qwen2.5-VL-3B-Instruct-Q4_K_M',
+    [switch]$Directional
 )
 
 $ErrorActionPreference = 'Stop'
@@ -54,6 +55,7 @@ try {
         $evaluationArgs = @('--use-running-server', '--port', $Port, '--output', $Output,
             '--manifest', $Manifest, '--conditions', $Conditions, '--model-name', $ModelName)
         if ($PromptFile) { $evaluationArgs += @('--prompt-file', $PromptFile) }
+        if ($Directional) { $evaluationArgs += '--directional' }
         python pilot/evaluate.py @evaluationArgs
         if ($LASTEXITCODE -ne 0) { throw "Evaluation failed with status $LASTEXITCODE" }
     } finally {

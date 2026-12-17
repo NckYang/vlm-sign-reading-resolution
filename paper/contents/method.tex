@@ -1,0 +1,37 @@
+﻿\section{方法與實驗設計}
+\subsection{任務定義}
+給定一張具有上下兩排方向資訊的指標影像，模型需判斷目標箭頭朝左或朝右。本文定義兩種提問條件。「指定列」提供箭頭所在的上排或下排。「指定設施」提供該箭頭對應的目的地名稱或編號，其中設施包括房間、登機門及其他指標目的地。
+
+圖~\ref{fig:task} 以 101--102 房的指標說明兩種問題。目標是上排的左向箭頭，兩問的正確答案皆為左。每次推論獨立提供一張圖片與一個問題，問句結尾統一附上 \emph{Answer with exactly LEFT or RIGHT.}
+
+\begin{center}
+\begin{minipage}{0.98\linewidth}
+\centering
+\begin{minipage}{0.26\linewidth}
+\includegraphics[width=\linewidth,height=4.1cm,keepaspectratio]{figs/task-example.png}
+\end{minipage}\hfill
+\begin{minipage}{0.69\linewidth}
+指定列（以位置指認目標）\\
+\emph{Does the arrow in the top row of this sign point left or right?}\\[6pt]
+指定設施（以目的地指認目標）\\
+\emph{Does the arrow for Rooms 101-102 on this sign point left or right?}\\[6pt]
+目標為上排 101--102 房，正確方向為左。
+\end{minipage}
+\par\medskip
+\refstepcounter{figure}\label{fig:task}
+{圖 \thefigure\quad 任務範例與實際英文問句。兩種問法指向同一支箭頭。照片取自 Hotel Emerald 官方圖庫~\cite{emerald}。}
+\end{minipage}
+\end{center}
+
+\subsection{資料與影像處理}
+正式集包含從公開來源選取的 20 張實拍照片，涵蓋旅館、機場、車站、醫院、觀光景點與博物館。開發階段使用的 10 張照片全部排除。選圖條件為裁切後具有上下兩個可辨識的方向區塊，各含一支完整水平箭頭及清楚可讀的目的地。部分區塊有多個目的地共用一支箭頭，從中選定一個作為提問目標。每張各有一支左向和右向箭頭，上排朝左與朝右的照片各 10 張。來源、裁切座標、標籤和篩選理由均保存在標註清單。
+
+基準圖由原始照片矩形裁切，長邊上限為 1,000 像素。其餘條件將基準圖寬高各縮至 $1/2$ 或 $1/4$，再放回基準尺寸。縮小採 Lanczos，像素數向下取整，放大採雙三次插值。例如，$800\times400$ 像素影像的四分之一條件先縮至 $200\times100$，再放回 $800\times400$。各條件具有相同的畫面範圍與輸入尺寸。
+
+\subsection{模型設定與評估指標}
+實驗使用 Gemma 3 4B IT 的 Q4\_K\_M 量化權重、固定視覺投影檔及 llama.cpp。依序完成基準、半解析度與四分之一解析度，設定 temperature 為 0、seed 為 42、最多生成 12 個 token，並停用提示快取。每張照片的兩支箭頭各以兩種問法測試三種解析度，共取得 $20\times2\times2\times3=240$ 筆回答。評分允許大小寫、前後空白與一個句尾句點或驚嘆號的差異，方向錯誤或格式無效均計錯。
+
+每種問法在每個解析度的正確率以 40 支箭頭為分母。另將同一箭頭的兩個回答配對，分成兩問都對、僅指定列正確、僅指定設施正確、兩問都錯四種情形。回答不一致率定義為兩問方向不同的箭頭數除以 40。由於答案只有左右兩類且皆符合格式，兩個「僅一問正確」欄位的合計即為不一致數。兩問皆錯時方向相同，因此一致性須與正確率一併解讀。
+
+兩問降幅差定義為指定設施相對基準的正確率變化，減去指定列的對應變化。其不確定性以照片為單位做成對 bootstrap。每次有放回抽取 20 張照片，保留照片下全部回答，固定種子 42 重複 10,000 次，以第 2.5 與第 97.5 百分位數形成 95\% 區間。
+

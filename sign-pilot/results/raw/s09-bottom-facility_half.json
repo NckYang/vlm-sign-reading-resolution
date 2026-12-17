@@ -1,0 +1,43 @@
+{
+  "sample_id": "s09-bottom-facility",
+  "condition": "half",
+  "prompt": "Does the arrow for Gates D12-18 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "2d53ac77d8f5fa41d86338c4d0d2fb3e72c4ccd6f261c8ed1850950115df86cd",
+  "elapsed_seconds": 0.7585615999996662,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797442339,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 293,
+      "total_tokens": 295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-KxsisvdOpiUeLfuJbGZqdvlJPs9fMuNt",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 293,
+      "prompt_ms": 716.645,
+      "prompt_per_token_ms": 2.445887372013652,
+      "prompt_per_second": 408.849569870717,
+      "predicted_n": 2,
+      "predicted_ms": 17.722,
+      "predicted_per_token_ms": 17.722,
+      "predicted_per_second": 56.42703983749012
+    }
+  }
+}

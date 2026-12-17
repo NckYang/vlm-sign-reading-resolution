@@ -1,0 +1,7 @@
+resolution,task,correct,total,accuracy_pct,change_pp,correct_to_wrong,wrong_to_correct
+full,row,37,40,92.5,0.0,0,0
+full,facility,40,40,100.0,0.0,0,0
+half,row,36,40,90.0,-2.5,2,1
+half,facility,37,40,92.5,-7.5,3,0
+quarter,row,33,40,82.5,-10.0,5,1
+quarter,facility,34,40,85.0,-15.0,6,0

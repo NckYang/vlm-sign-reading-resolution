@@ -1,0 +1,10 @@
+﻿{
+  "model": "Gemma-3-4B-IT-Q4_K_M",
+  "python": "3.13.5",
+  "pillow": "12.0.0",
+  "sha256": {
+    "range-gemma-q4.gguf": "882e8d2db44dc554fb0ea5077cb7e4bc49e7342a1f0da57901c0802ea21a0863",
+    "gemma-mmproj.gguf": "8c0fb064b019a6972856aaae2c7e4792858af3ca4561be2dbf649123ba6c40cb",
+    "llama-api/llama-server.exe": "278a3c3aee89ad6c34e6d3d7b00aa00bfde4acd6c011054a620c66d5478d7847"
+  }
+}

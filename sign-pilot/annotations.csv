@@ -1,0 +1,11 @@
+sign_id,file,crop,top_row,bottom_row,top_facility,bottom_facility,top_gold,bottom_gold,source_page,source_image
+s01,s01.jpg,.108 .26 .855 .646,top,bottom,Toilets,Gates 1-5,LEFT,RIGHT,https://www.indonesiaairport.com/airports/bali/passenger_guide.htm,https://www.indonesiaairport.com/images/airports/passenger-guides.jpg
+s02,s02.jpg,.176 .067 .807 .628,top,bottom,the escalator,AED,RIGHT,LEFT,https://shinkicom.exblog.jp/16595250,https://pds.exblog.jp/pds/1/201210/15/30/a0283230_1849353.jpg
+s03,s03.jpg,0 0 1 .489,top,bottom,Gates E01-E19,Gates E20-E27,LEFT,RIGHT,https://soso.huitu.com/search/?kw=%E5%8C%97%E4%BA%AC%E9%A6%96%E9%83%BD%E6%9C%BA%E5%9C%BA%E4%BF%A1%E6%81%AF%E6%A0%8F%E6%8C%87%E7%A4%BA%E7%89%8C,https://photo-static-api.fotomore.com/creative/vcg/veer/612/veer-150176985.jpg
+s04,s04.jpg,.076 .329 .508 .545,top,bottom,Gates 14 and 15,Gates 16-17,LEFT,RIGHT,https://shin.tw/philippines-mcia/,https://img.fun-life.com.tw/philippines/mcia/DSC09778.jpg
+s05,s05.jpg,.070 .30 .811 .623,top,bottom,Gates 01-04,Gates 05-33,LEFT,RIGHT,https://oimparcial.com.br/noticias/2022/11/voos-de-sao-luis-fortaleza-por-r-316-e-para-sao-paulo-a-r-410-ida-e-volta/,https://oimparcial.com.br/app/uploads/2022/11/voo.jpg
+s06,s06.jpg,.085 .143 .942 .295,top,bottom,Toilets,Receptions A4 to A6,LEFT,RIGHT,https://buronorth.com/projects/rch/,https://buronorth.com/app/uploads/2024/02/240825_Design_P_9.jpg
+s07,s07.jpg,0 0 1 1,first,second,Gates 1-4,Gates 5-12,LEFT,RIGHT,https://depositphotos.com/photos/airport-bathroom.html,https://st3.depositphotos.com/1001564/32029/i/450/depositphotos_320296106-stock-photo-toilet-and-gates-signs-showing.jpg
+s08,s08.jpg,.025 .045 .846 .717,first,third,Gates 36-48,Gates 51-57,RIGHT,LEFT,https://supersign.ae/projects/airlines--airport,https://supersign.ae/uploads/projects/75435Airport%20-%20Directional%20Illuminated%20Hanging%20Sign.png
+s09,s09.jpg,.522 .29 .668 .505,top,bottom,Gate D11,Gates D12-18,RIGHT,LEFT,https://taithaitimes.com/article/detail/7294,https://taithaitimes.com/upload/1766658749.jpg
+s10,s10.jpg,.311 .403 .702 .598,first,third,Temple Univ Center City,Convention Center District,LEFT,RIGHT,https://medium.com/nightingale/wayfinding-is-where-place-meets-information-design-b668aa224349,https://miro.medium.com/v2/resize%3Afit%3A1400/1%2ADuvvth51rVnUzFCvXFQ09g.jpeg

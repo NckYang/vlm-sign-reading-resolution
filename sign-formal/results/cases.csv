@@ -1,0 +1,7 @@
+condition,sign_id,arrow,facility,gold,row_answer,facility_answer
+half,f16,top,Rooms 101-102,LEFT,LEFT,RIGHT
+half,f17,bottom,Rooms 605-608,LEFT,LEFT,RIGHT
+quarter,f12,top,Rooms 301-311,LEFT,LEFT,RIGHT
+quarter,f14,bottom,Rooms 205-208,LEFT,LEFT,RIGHT
+quarter,f16,top,Rooms 101-102,LEFT,LEFT,RIGHT
+quarter,f17,bottom,Rooms 605-608,LEFT,LEFT,RIGHT

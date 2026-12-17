@@ -1,0 +1,43 @@
+{
+  "sample_id": "s05-top-facility",
+  "condition": "quarter",
+  "prompt": "Does the arrow for Gates 01-04 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "f044d46521ae64a78c15e701dc7bf2313f6278042283a0a9d80c50ac5778431e",
+  "elapsed_seconds": 0.75404189999972,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LEFT"
+        }
+      }
+    ],
+    "created": 1797442394,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 293,
+      "total_tokens": 295,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-UQidS8hzOUs8x0U7o8NqQaHRvZ5K03Do",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 293,
+      "prompt_ms": 708.733,
+      "prompt_per_token_ms": 2.4188839590443685,
+      "prompt_per_second": 413.41379616865595,
+      "predicted_n": 2,
+      "predicted_ms": 18.09,
+      "predicted_per_token_ms": 18.09,
+      "predicted_per_second": 55.2791597567717
+    }
+  }
+}

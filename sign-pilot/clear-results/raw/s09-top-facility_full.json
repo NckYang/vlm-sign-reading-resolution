@@ -1,0 +1,43 @@
+{
+  "sample_id": "s09-top-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for Gate D11 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "b03b3b0941c2dca0af0739c99862b4bb5ab14293557f2d962e24193edccd08f8",
+  "elapsed_seconds": 0.8056233000024804,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797443624,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 290,
+      "total_tokens": 292,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Uunxk878ITXgNBOPhxgRIYSwYrSmuxh6",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 290,
+      "prompt_ms": 747.885,
+      "prompt_per_token_ms": 2.5789137931034483,
+      "prompt_per_second": 387.7601502904858,
+      "predicted_n": 2,
+      "predicted_ms": 19.697,
+      "predicted_per_token_ms": 19.697,
+      "predicted_per_second": 50.76915266284206
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sample_id": "f07-bottom-facility",
+  "condition": "full",
+  "prompt": "Does the arrow for North Wing Ward 22 on this sign point left or right? Answer with exactly LEFT or RIGHT.",
+  "image_sha256": "c25433d5fd0a2e07dfa90a3c3ac0f4538f7296ec6034809e2bd3836c03ac5ee4",
+  "elapsed_seconds": 0.79499080000096,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "RIGHT"
+        }
+      }
+    ],
+    "created": 1797444793,
+    "model": "Gemma-3-4B-IT-Q4_K_M",
+    "system_fingerprint": "b13331-9a576d607",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 292,
+      "total_tokens": 294,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-MyXCkoWuM8RvNjqrpLaqAiLVZRY2mSY3",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 292,
+      "prompt_ms": 735.83,
+      "prompt_per_token_ms": 2.519965753424658,
+      "prompt_per_second": 396.8307897204517,
+      "predicted_n": 2,
+      "predicted_ms": 18.947,
+      "predicted_per_token_ms": 18.947,
+      "predicted_per_second": 52.77880403230063
+    }
+  }
+}
