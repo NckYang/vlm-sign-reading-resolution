@@ -1,4 +1,4 @@
-# HW3 mini-thesis 初稿
+# 降低影像解析度後，VLM 判讀指標方向時會出現哪些錯誤？
 
 | 檔案 | 內容 |
 |---|---|
@@ -7,7 +7,7 @@
 | `contents/related.tex`、`contents/method.tex` | 相關研究與實驗設計 |
 | `contents/exp.tex` | 成對錯誤表、正確率表、案例圖與結果說明 |
 | `contents/disc.tex` | 討論、限制、結論、重現性與 AI 使用聲明 |
-| `figs/case-preview.jpg` | f14、f16 案例圖，源自 `sign-formal/case-preview.jpg` |
+| `figs/task-example.png`、`figs/case-preview.jpg` | 圖 1 使用 f16 的基準圖，圖 2 對照 f14 與 f16 在基準與半尺寸下的影像 |
 | `ref.bib` | BibTeX 文獻及圖片來源 |
 | `ai-log.md` | 逐次記錄 AI 協助的工作與查核方式 |
 
@@ -29,4 +29,31 @@ xelatex -halt-on-error main.tex
 LaTeX 樣式來源見 [作業指定的 Overleaf 模板](https://www.overleaf.com/latex/templates/style-and-template-for-preprints-arxiv-bio-arxiv/fxsnsrzpnvwc) 與 [arxiv-style 原始碼](https://github.com/kourgeorge/arxiv-style)。
 
 全文修訂版見 [vlm-sign-reading-resolution.pdf](vlm-sign-reading-resolution.pdf)。
+
+## 核對本文數據
+
+在專案根目錄執行 `python sign-formal/reproduce.py`。預設輸出目錄 `reproduced/` 須尚未存在。也可用 `--output` 指定新目錄，再把下列程式中的路徑改成該目錄。
+
+`paper-results.md` 的 Table 1 和 Table 2 對應論文前兩張表，Figure 2 cases 對應表 3。`row` 表示問位置，`facility` 表示問目的地。以下 PowerShell 指令核對第 4.2 節與第 4.4 節的補充統計，將照片編號與上、下排合在一起辨認每支箭頭。
+
+```powershell
+$answers = Import-Csv -Encoding UTF8 reproduced/predictions.csv
+$arrows = $answers | Group-Object sign_id, arrow
+$baseline = $arrows | Where-Object {
+    @($_.Group | Where-Object { $_.condition -eq 'full' -and $_.correct -eq '1' }).Count -eq 2
+}
+$baseline.Count
+foreach ($level in 'half', 'quarter') {
+    $level
+    $baseline | ForEach-Object {
+        $wrong = @($_.Group | Where-Object { $_.condition -eq $level -and $_.correct -eq '0' })
+        if ($wrong.Count -eq 0) { 'both correct' }
+        elseif ($wrong.Count -eq 2) { 'both wrong' }
+        else { $wrong[0].task + ' wrong' }
+    } | Group-Object | Select-Object Name, Count
+}
+($answers | Where-Object { $_.correct -eq '0' } | Group-Object sign_id, arrow).Count
+```
+
+基準圖有 37 支兩問都對。依「兩問都對、只有問位置錯、只有問目的地錯、兩問都錯」的順序，半尺寸為 33、1、2、1，四分之一尺寸為 28、4、4、1。最後一行數出三組合計至少答錯一次的 12 支箭頭。第 4.2 節只追蹤基準兩問都對的 37 支，表 1 包含全部 40 支。
 
